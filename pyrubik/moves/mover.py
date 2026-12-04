@@ -65,6 +65,16 @@ class Mover:
             case "Fww": cube = self.w_moves.move_Fw(cube, 3)
             case "Fww'": cube = self.w_moves.move_Fw_prime(cube, 3)
             case "Fww2": cube = self.w_moves.move_Fw2(cube, 3)
+            
+            case "B": cube = self.std_moves.move_B(cube)
+            case "B'": cube = self.std_moves.move_B_prime(cube)
+            case "B2": cube = self.std_moves.move_B2(cube)
+            case "Bw": cube = self.w_moves.move_Bw(cube)
+            case "Bw'": cube = self.w_moves.move_Bw_prime(cube)
+            case "Bw2": cube = self.w_moves.move_Bw2(cube)
+            case "Bww": cube = self.w_moves.move_Bw(cube, 3)
+            case "Bww'": cube = self.w_moves.move_Bw_prime(cube, 3)
+            case "Bww2": cube = self.w_moves.move_Bw2(cube, 3)
 
             case "y": cube = self.axis_moves.move_y(cube)
             case "y'": cube = self.axis_moves.move_y_prime(cube)

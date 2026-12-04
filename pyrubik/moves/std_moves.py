@@ -194,3 +194,38 @@ class STDMoves(Moves):
         for _ in range(2):
             cube = self.move_F(cube)
         return cube
+
+    def move_B(self, cube: Cube) -> Cube:
+        """ move Back face """
+        size: int = len(cube.back)
+        cube.back = self.rh.rotate(cube.back)
+        
+        new_up: Face = self.rh.gen_empty_face(size)
+        new_left: Face = self.rh.gen_empty_face(size)
+        new_right: Face = self.rh.gen_empty_face(size)
+        new_down: Face = self.rh.gen_empty_face(size)
+        
+        for i in range(size):
+            new_up[i][size-1] = cube.right[i][size-1]
+            new_left[0][i] = cube.up[0][i]
+            new_right[size-1][i] = cube.down[size-1][i]
+            new_down[i][0] = cube.left[i][0]
+        
+        cube.up = self.rh.transfert(cube.up, self.rh.rotate_async(new_up))
+        cube.left = self.rh.transfert(cube.left, self.rh.rotate_async(new_left))
+        cube.right = self.rh.transfert(cube.right, self.rh.rotate_async(new_right))
+        cube.down = self.rh.transfert(cube.down, self.rh.rotate_async(new_down))
+
+        return cube
+
+    def move_B_prime(self, cube: Cube) -> Cube:
+        """ move Back face other way """
+        for _ in range(3):
+            cube = self.move_B(cube)
+        return cube
+    
+    def move_B2(self, cube: Cube) -> Cube:
+        """ move Back face twice """
+        for _ in range(2):
+            cube = self.move_B(cube)
+        return cube

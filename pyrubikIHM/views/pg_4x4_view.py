@@ -39,6 +39,10 @@ class Pygame4x4View(PGView):
                     self.cube = self.mover.simple_move(self.cube, "F")
                 case pygame.K_f:
                     self.cube = self.mover.simple_move(self.cube, "F'")
+                case pygame.K_g:
+                    self.cube = self.mover.simple_move(self.cube, "B")
+                case pygame.K_h:
+                    self.cube = self.mover.simple_move(self.cube, "B'")
                 case pygame.K_LEFT:
                     self.cube = self.mover.simple_move(self.cube, "y")
                 case pygame.K_RIGHT:
