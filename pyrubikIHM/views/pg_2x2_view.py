@@ -1,6 +1,5 @@
 import pygame
 
-from pyrubikIHM.pg_drawers.pg_draw_2x2 import PGDrawer2x2
 from pyrubikIHM.views.pg_view import PGView
 
 
@@ -9,11 +8,11 @@ class Pygame2x2View(PGView):
     
     def __init__(self, title):
         super().__init__(title)
-        self.pg_draw_2x2 = PGDrawer2x2()
         self.cube = self.builder.build(2)
+        self.drawer = self.facto_drawer.make(len(self.cube.front))
         
     def _render(self):
-        self.pg_draw_2x2.draw(self.screen, self.cube)
+        self.drawer.draw(self.screen, self.cube)
         
     def _handle_events(self, event):
         if event.type == pygame.KEYDOWN:

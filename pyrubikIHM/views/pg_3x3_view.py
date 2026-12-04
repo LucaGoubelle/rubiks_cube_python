@@ -1,6 +1,5 @@
 import pygame
 
-from pyrubikIHM.pg_drawers.pg_draw_3x3 import PGDrawer3x3
 from pyrubikIHM.views.pg_view import PGView
 
 
@@ -9,11 +8,11 @@ class Pygame3x3View(PGView):
 
     def __init__(self, title):
         super().__init__(title)
-        self.pg_drawer = PGDrawer3x3()
         self.cube = self.builder.build(3)
+        self.drawer = self.facto_drawer.make(len(self.cube.front))
 
     def _render(self):
-        self.pg_drawer.draw(self.screen, self.cube)
+        self.drawer.draw(self.screen, self.cube)
 
     def _handle_events(self, event):
         if event.type == pygame.KEYDOWN:

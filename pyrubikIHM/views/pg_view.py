@@ -5,6 +5,7 @@ import pygame
 from pyrubik.data.cube_builder import CubeBuilder
 from pyrubik.moves.mover import Mover
 from pyrubik.moves.scrambler import CubeScrambler
+from pyrubikIHM.drawer_pg_factory import DrawerPGFactory
 
 
 class PGView:
@@ -17,6 +18,7 @@ class PGView:
         pygame.display.set_caption(title)
         self.bgcolor = (32,32,32)
         self.builder = CubeBuilder()
+        self.facto_drawer = DrawerPGFactory()
         self.mover = Mover()
         self.scrambler = CubeScrambler()
         

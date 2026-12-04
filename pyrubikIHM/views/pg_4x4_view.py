@@ -1,7 +1,6 @@
 """ pygame 4x4 view """
 import pygame
 
-from pyrubikIHM.pg_drawers.pg_draw_4x4 import PGDrawer4x4
 from pyrubikIHM.views.pg_view import PGView
 
 
@@ -10,11 +9,11 @@ class Pygame4x4View(PGView):
     
     def __init__(self, title):
         super().__init__(title)
-        self.pg_drawer = PGDrawer4x4()
         self.cube = self.builder.build(4)
+        self.drawer = self.facto_drawer.make(len(self.cube.front))
         
     def _render(self):
-        self.pg_drawer.draw(self.screen, self.cube)
+        self.drawer.draw(self.screen, self.cube)
 
     def _handle_events(self, event):
         if event.type == pygame.KEYDOWN:

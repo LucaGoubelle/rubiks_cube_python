@@ -9,11 +9,11 @@ class Pygame6x6View(PGView):
     
     def __init__(self, title):
         super().__init__(title)
-        self.pg_drawer = PGDrawer6x6()
         self.cube = self.builder.build(6)
+        self.drawer = self.facto_drawer.make(len(self.cube.front))
         
     def _render(self):
-        self.pg_drawer.draw(self.screen, self.cube)
+        self.drawer.draw(self.screen, self.cube)
 
     def _handle_events(self, event):
         if event.type == pygame.KEYDOWN:
