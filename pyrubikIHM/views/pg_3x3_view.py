@@ -1,7 +1,5 @@
 import pygame
-from pyrubik.data.cube_builder import CubeBuilder
-from pyrubik.moves.mover import Mover
-from pyrubik.moves.scrambler import CubeScrambler
+
 from pyrubikIHM.pg_drawers.pg_draw_3x3 import PGDrawer3x3
 from pyrubikIHM.views.pg_view import PGView
 
@@ -12,10 +10,7 @@ class Pygame3x3View(PGView):
     def __init__(self, title):
         super().__init__(title)
         self.pg_drawer = PGDrawer3x3()
-        self.builder = CubeBuilder()
         self.cube = self.builder.build(3)
-        self.mover = Mover()
-        self.scrambler = CubeScrambler()
 
     def _render(self):
         self.pg_drawer.draw(self.screen, self.cube)

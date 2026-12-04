@@ -24,6 +24,7 @@ class Mover:
             case "Uw2": cube = self.w_moves.move_Uw2(cube)
             case "Uww": cube = self.w_moves.move_Uw(cube, 3)
             case "Uww'": cube = self.w_moves.move_Uw_prime(cube, 3)
+            case "Uww2": cube = self.w_moves.move_Uw2(cube, 3)
             
             case "D": cube = self.std_moves.move_D(cube)
             case "D'": cube = self.std_moves.move_D_prime(cube)
@@ -33,6 +34,7 @@ class Mover:
             case "Dw2": cube = self.w_moves.move_Dw2(cube)
             case "Dww": cube = self.w_moves.move_Dw(cube, 3)
             case "Dww'": cube = self.w_moves.move_Dw_prime(cube, 3)
+            case "Dww2": cube = self.w_moves.move_Dw2(cube, 3)
             
             case "L": cube = self.std_moves.move_L(cube)
             case "L'": cube = self.std_moves.move_L_prime(cube)
@@ -42,6 +44,7 @@ class Mover:
             case "Lw2": cube = self.w_moves.move_Lw2(cube)
             case "Lww": cube = self.w_moves.move_Lw(cube, 3)
             case "Lww'": cube = self.w_moves.move_Lw_prime(cube, 3)
+            case "Lww2": cube = self.w_moves.move_Lw2(cube, 3)
             
             case "R": cube = self.std_moves.move_R(cube)
             case "R'": cube = self.std_moves.move_R_prime(cube)
@@ -51,6 +54,7 @@ class Mover:
             case "Rw2": cube = self.w_moves.move_Rw2(cube)
             case "Rww": cube = self.w_moves.move_Rw(cube, 3)
             case "Rww'": cube = self.w_moves.move_Rw_prime(cube, 3)
+            case "Rww2": cube = self.w_moves.move_Rw2(cube, 3)
             
             case "F": cube = self.std_moves.move_F(cube)
             case "F'": cube = self.std_moves.move_F_prime(cube)
@@ -60,6 +64,7 @@ class Mover:
             case "Fw2": cube = self.w_moves.move_Fw2(cube)
             case "Fww": cube = self.w_moves.move_Fw(cube, 3)
             case "Fww'": cube = self.w_moves.move_Fw_prime(cube, 3)
+            case "Fww2": cube = self.w_moves.move_Fw2(cube, 3)
 
             case "y": cube = self.axis_moves.move_y(cube)
             case "y'": cube = self.axis_moves.move_y_prime(cube)

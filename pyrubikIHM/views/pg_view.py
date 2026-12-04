@@ -2,6 +2,10 @@
 import sys
 import pygame
 
+from pyrubik.data.cube_builder import CubeBuilder
+from pyrubik.moves.mover import Mover
+from pyrubik.moves.scrambler import CubeScrambler
+
 
 class PGView:
     """ pygame view """
@@ -12,6 +16,9 @@ class PGView:
         self.screen = pygame.display.set_mode((1200,780))
         pygame.display.set_caption(title)
         self.bgcolor = (32,32,32)
+        self.builder = CubeBuilder()
+        self.mover = Mover()
+        self.scrambler = CubeScrambler()
         
     def run(self):
         while True:

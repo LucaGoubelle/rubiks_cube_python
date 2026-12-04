@@ -1,7 +1,6 @@
 """ pygame 7x7 view """
 import pygame
-from pyrubik.data.cube_builder import CubeBuilder
-from pyrubik.moves.mover import Mover
+
 from pyrubikIHM.pg_drawers.pg_draw_7x7 import PGDrawer7x7
 from pyrubikIHM.views.pg_view import PGView
 
@@ -11,9 +10,7 @@ class Pygame7x7View(PGView):
     def __init__(self, title):
         super().__init__(title)
         self.pg_drawer = PGDrawer7x7()
-        cube_builder = CubeBuilder()
-        self.cube = cube_builder.build(7)
-        self.mover = Mover()
+        self.cube = self.builder.build(7)
 
     def _render(self):
         self.pg_drawer.draw(self.screen, self.cube)
@@ -29,3 +26,23 @@ class Pygame7x7View(PGView):
                     self.cube = self.mover.simple_move(self.cube, "R")
                 case pygame.K_l:
                     self.cube = self.mover.simple_move(self.cube, "R'")
+                case pygame.K_d:
+                    self.cube = self.mover.simple_move(self.cube, "D")
+                case pygame.K_q:
+                    self.cube = self.mover.simple_move(self.cube, "D'")
+                case pygame.K_s:
+                    self.cube = self.mover.simple_move(self.cube, "L")
+                case pygame.K_z:
+                    self.cube = self.mover.simple_move(self.cube, "L'")
+                case pygame.K_j:
+                    self.cube = self.mover.simple_move(self.cube, "F")
+                case pygame.K_f:
+                    self.cube = self.mover.simple_move(self.cube, "F'")
+                case pygame.K_LEFT:
+                    self.cube = self.mover.simple_move(self.cube, "y")
+                case pygame.K_RIGHT:
+                    self.cube = self.mover.simple_move(self.cube, "y'")
+                case pygame.K_SPACE:
+                    self.cube = self.scrambler.scramble(self.cube)
+                case pygame.K_ESCAPE:
+                    self.cube = self.builder.build(7)
