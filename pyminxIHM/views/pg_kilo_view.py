@@ -15,3 +15,6 @@ class PygameKilominxView(PGView):
         
     def _render(self):
         self.pg_draw_kilo.draw(self.screen, self.minx)
+
+    def _handle_events(self, event):
+        pass

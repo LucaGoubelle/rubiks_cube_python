@@ -14,3 +14,6 @@ class PygameMegaminxView(PGView):
         
     def _render(self):
         self.pg_draw_mega.draw(self.screen, self.minx)
+
+    def _handle_events(self, event):
+        pass
