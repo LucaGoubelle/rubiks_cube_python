@@ -5,7 +5,7 @@ from pyminx.moves.megaminx.megaminx_mover import MegaminxMover
 from pyminx.moves.master_kilominx.mk_mover import MasterKilominxMover
 
 
-class MoverFactory:
+class MinxMoverFactory:
     """ 
     mover factory
     @author: LucaGoubelle

@@ -17,8 +17,8 @@ class MegaminxMover(MinxMover):
     def simple_move(self, minx: Megaminx, mv: str) -> Megaminx:
         match mv:
             case "U": return self.std_moves.move_U(minx)
-            case "U'": return minx
-            case "U2": return minx
+            case "U'": return self.std_moves.move_U_prime(minx)
+            case "U2": return self.std_moves.move_U2(minx)
             
             case "D": return self.std_moves.move_D(minx)
             case "D'": return minx

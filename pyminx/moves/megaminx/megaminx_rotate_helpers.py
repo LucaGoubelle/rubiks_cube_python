@@ -8,21 +8,19 @@ class MegaminxRotateHelper(RotateHelpers):
     @author: LucaGoubelle
     """
     
-    @staticmethod
-    def gen_empty_face() -> Face:
+    def gen_empty_face(self) -> Face:
         """
         generate an empty megaminx face
         @author: LucaGoubelle
         """
         return [[""] * 10, [""]]
     
-    @staticmethod
-    def rotate(face: Face) -> Face:
+    def rotate(self, face: Face) -> Face:
         """
         rotate a face clockwise
         @author: LucaGoubelle
         """
-        new_face: Face = MegaminxRotateHelper.gen_empty_face()
+        new_face: Face = self.gen_empty_face()
         
         new_face[0][0] = face[0][8]
         new_face[0][1] = face[0][9]
@@ -39,13 +37,12 @@ class MegaminxRotateHelper(RotateHelpers):
         
         return new_face
     
-    @staticmethod
-    def rotate_async(face: Face) -> Face:
+    def rotate_async(self, face: Face) -> Face:
         """
         rotate a face counter-clockwise
         @author: LucaGoubelle
         """
-        new_face: Face = MegaminxRotateHelper.gen_empty_face()
+        new_face: Face = self.gen_empty_face()
         
         new_face[0][0] = face[0][2]
         new_face[0][1] = face[0][3]
@@ -62,48 +59,43 @@ class MegaminxRotateHelper(RotateHelpers):
         
         return new_face
     
-    @staticmethod
-    def rotate_twice(face: Face) -> Face:
+    def rotate_twice(self, face: Face) -> Face:
         """
 
         @author: LucaGoubelle
         """
         for _ in range(2):
-            face = MegaminxRotateHelper.rotate(face)
+            face = self.rotate(face)
         return face
     
-    @staticmethod
-    def rotate_twice_async(face: Face) -> Face:
+    def rotate_twice_async(self, face: Face) -> Face:
         """
 
         @author: LucaGoubelle
         """
         for _ in range(2):
-            face = MegaminxRotateHelper.rotate_async(face)
+            face = self.rotate_async(face)
         return face
     
-    @staticmethod
-    def rotate_three(face: Face) -> Face:
+    def rotate_three(self, face: Face) -> Face:
         """
 
         @author: LucaGoubelle
         """
         for _ in range(3):
-            face = MegaminxRotateHelper.rotate(face)
+            face = self.rotate(face)
         return face
     
-    @staticmethod
-    def rotate_three_async(face: Face) -> Face:
+    def rotate_three_async(self, face: Face) -> Face:
         """
 
         @author: LucaGoubelle
         """
         for _ in range(3):
-            face = MegaminxRotateHelper.rotate_async(face)
+            face = self.rotate_async(face)
         return face
     
-    @staticmethod
-    def transfert(face: Face, new_face: Face) -> Face:
+    def transfert(self, face: Face, new_face: Face) -> Face:
         """
         transfert a face on another face
         @author: LucaGoubelle
