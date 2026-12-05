@@ -8,8 +8,7 @@ class MasterKilominxRotateHelpers(RotateHelpers):
     @author: LucaGoubelle
     """
 
-    @staticmethod
-    def gen_empty_face() -> Face:
+    def gen_empty_face(self) -> Face:
         """
         generate an empty master-kilominx face
         @author: LucaGoubelle
@@ -18,8 +17,7 @@ class MasterKilominxRotateHelpers(RotateHelpers):
 
     # todo: implement rotate + async
 
-    @staticmethod
-    def transfert(face: Face, new_face: Face) -> Face:
+    def transfert(self, face: Face, new_face: Face) -> Face:
         """
         transfert a face on another face,
         element of newFace are ignored if empty string

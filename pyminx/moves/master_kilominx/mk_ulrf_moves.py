@@ -1,10 +1,14 @@
 """ mk ulrf moves """
+from pyminx.moves.master_kilominx.mk_moves import MasterKilominxMoves
 
 
-class MasterKilominxULRFMoves:
+class MasterKilominxULRFMoves(MasterKilominxMoves):
     """
     mk ulrf moves
     """
+    
+    def __init__(self):
+        super().__init__()
 
     def move_U(self, minx):
         # todo : implement this
