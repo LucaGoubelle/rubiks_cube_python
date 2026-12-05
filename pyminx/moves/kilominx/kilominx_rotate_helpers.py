@@ -8,22 +8,19 @@ class KilominxRotateHelpers(RotateHelpers):
     @author: LucaGoubelle
     """
 
-    @staticmethod
-    def gen_empty_face() -> Face:
+    def gen_empty_face(self) -> Face:
         """
         generate an empty kilominx face
         @author: LucaGoubelle
         """
         return [""] * 5
-
     
-    @staticmethod
-    def rotate(face: Face) -> Face:
+    def rotate(self, face: Face) -> Face:
         """ 
         rotate a face clockwise 
         @author: LucaGoubelle
         """
-        new_face: Face = KilominxRotateHelpers.gen_empty_face()
+        new_face: Face = self.gen_empty_face()
 
         new_face[0] = face[4]
         new_face[1] = face[0]
@@ -33,14 +30,12 @@ class KilominxRotateHelpers(RotateHelpers):
 
         return new_face
 
-    
-    @staticmethod
-    def rotate_async(face: Face) -> Face:
+    def rotate_async(self, face: Face) -> Face:
         """ 
         rotate a face counter-clockwise 
         @author: LucaGoubelle
         """
-        new_face: Face = KilominxRotateHelpers.gen_empty_face()
+        new_face: Face = self.gen_empty_face()
 
         new_face[0] = face[1]
         new_face[1] = face[2]
@@ -50,31 +45,25 @@ class KilominxRotateHelpers(RotateHelpers):
 
         return new_face
 
-    
-    @staticmethod
-    def rotate_twice(face: Face) -> Face:
+    def rotate_twice(self, face: Face) -> Face:
         """ 
         rotate a face clockwise twice 
         @author: LucaGoubelle
         """
         for _ in range(2):
-            face = KilominxRotateHelpers.rotate(face)
+            face = self.rotate(face)
         return face
 
-    
-    @staticmethod
-    def rotate_async_twice(face: Face) -> Face:
+    def rotate_async_twice(self, face: Face) -> Face:
         """ 
         rotate a face counter-clockwise twice 
         @author: LucaGoubelle
         """
         for _ in range(2):
-            face = KilominxRotateHelpers.rotate_async(face)
+            face = self.rotate_async(face)
         return face
 
-    
-    @staticmethod
-    def transfert(face: Face, new_face: Face) -> Face:
+    def transfert(self, face: Face, new_face: Face) -> Face:
         """
         transfert a face on another face,
         if the face contain empty string,

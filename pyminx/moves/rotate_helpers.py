@@ -8,8 +8,7 @@ class RotateHelpers:
     @author: LucaGoubelle
     """
     
-    @staticmethod
-    def copy_face(face):
+    def copy_face(self, face):
         """
         return a deep copy of the provided face param
         @author: LucaGoubelle
