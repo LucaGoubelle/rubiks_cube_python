@@ -32,7 +32,7 @@ class JSONSaveHandler:
         """
         try:
             fullpath: str = self.filepath+filename
-            data: dict[str, Any] = cube.__dict__
+            data: dict[str, Any] = cube.to_dict()
             with open(fullpath, "w") as file:
                 json.dump(data, file, indent=4)
             return "success !"

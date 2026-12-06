@@ -1,6 +1,7 @@
 """ pygame 5x5 view """
 import pygame
 
+from pyrubik.data.json_save_handler import JSONSaveHandler
 from pyrubikIHM.views.pg_view import PGView
 
 class Pygame5x5View(PGView):
@@ -10,6 +11,7 @@ class Pygame5x5View(PGView):
         super().__init__(title)
         self.cube = self.builder.build(5)
         self.drawer = self.facto_drawer.make(len(self.cube.front))
+        self.json_save_handler = JSONSaveHandler()
         
     def _render(self):
         self.drawer.draw(self.screen, self.cube)
@@ -49,3 +51,7 @@ class Pygame5x5View(PGView):
                     self.cube = self.scrambler.scramble(self.cube)
                 case pygame.K_ESCAPE:
                     self.cube = self.builder.build(5)
+                case pygame.K_1:
+                    self.json_save_handler.save("5x5.json", self.cube)
+                case pygame.K_0:
+                    self.cube = self.json_save_handler.load("5x5.json")
