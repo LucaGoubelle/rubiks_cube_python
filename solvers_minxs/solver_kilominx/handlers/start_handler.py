@@ -1,8 +1,8 @@
 """ start handler """
 from pyminx.data.models.kilominx import Kilominx
 
-from minx_solver_helpers.kilominx.kilominx_scanner import KilominxScanner
-from minx_solver_helpers.kilominx.kilominx_corner_seeker import KilominxCornerSeeker
+from solver_helpers.kilominx.kilominx_scanner import KilominxScanner
+from solver_helpers.kilominx.kilominx_corner_seeker import KilominxCornerSeeker
 
 from solver_kilominx.processors.first_corners.wbr_processor import WBRProcessor
 from solver_kilominx.handlers.handler import Handler

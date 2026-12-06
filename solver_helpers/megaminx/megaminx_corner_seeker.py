@@ -1,25 +1,25 @@
-""" megaminx edge seeker """
+""" megaminx corner seeker """
 from typing import List
-from minx_solver_helpers.megaminx.megaminx_scanner import MegaminxScanner
+from solver_helpers.megaminx.megaminx_scanner import MegaminxScanner
 from pyminx.data.models.megaminx import Megaminx
 
 
-class MegaminxEdgeSeeker:
+class MegaminxCornerSeeker:
     """ megaminx corner seeker """
 
     def __init__(self):
         self.scanner = MegaminxScanner()
 
 
-    def seek_edge(self, minx: Megaminx, posibilities: List[str]) -> str:
+    def seek_corner(self, minx: Megaminx, posibilities: List[str]) -> str:
         """
-        seek a specific edge, return relatives informations
+        seek a specific corner, return relatives informations
         @author: LucaGoubelle
         """
         targeted_orient: str = ""
         targeted_colors: str = ""
-        edges: dict = self.scanner.scan_edges(minx)
-        for k, v in edges.items():
+        corners: dict = self.scanner.scan_corners(minx)
+        for k, v in corners.items():
             if v in posibilities:
                 targeted_orient = k
                 targeted_colors = v

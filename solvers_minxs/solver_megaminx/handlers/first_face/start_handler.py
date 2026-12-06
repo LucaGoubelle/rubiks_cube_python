@@ -1,7 +1,7 @@
 """ start handler """
 from pyminx.data.models.megaminx import Megaminx
 
-from minx_solver_helpers.megaminx.megaminx_scanner import MegaminxScanner
+from solver_helpers.megaminx.megaminx_scanner import MegaminxScanner
 from solver_megaminx.processors.center_orient_processor import CenterOrientProcessor
 from solver_megaminx.handlers.handler import Handler
 
