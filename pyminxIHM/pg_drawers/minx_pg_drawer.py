@@ -5,8 +5,13 @@ class MinxPGDrawer:
     """ Minx PG drawer """
     
     def draw(self, screen, minx):
-        # todo: think about inheritance (code inject) for this mother class
-        pass
+        self._draw_body(screen)
+        self._draw_up(screen, minx.up)
+        self._draw_front(screen, minx.front)
+        self._draw_left(screen, minx.left)
+        self._draw_right(screen, minx.right)
+        self._draw_down_left(screen, minx.down_left)
+        self._draw_down_right(screen, minx.down_right)
 
     def _draw_sticker(self, screen, elem, pts):
         pygame.draw.polygon(screen, elem, pts)
