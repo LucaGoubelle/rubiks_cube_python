@@ -1,6 +1,5 @@
 import pygame
-from pyminx.data.minx_factory import MinxFactory
-from pyminx.moves.mover_factory import MinxMoverFactory
+
 from pyminxIHM.pg_drawers.pg_draw_kilominx import PGKilominxDrawer
 from pyminxIHM.views.pg_view import PGView
 
@@ -11,10 +10,6 @@ class PygameKilominxView(PGView):
     def __init__(self, title):
         super().__init__(title)
         self.pg_draw_kilo = PGKilominxDrawer()
-        factory = MinxFactory()
-        facto_mover = MinxMoverFactory()
-        self.minx = factory.make("kilominx")
-        self.mover = facto_mover.make("kilominx")
         
     def _render(self):
         self.pg_draw_kilo.draw(self.screen, self.minx)

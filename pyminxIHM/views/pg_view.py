@@ -2,6 +2,8 @@
 import sys
 import pygame
 
+from pyminx.data.minx_factory import MinxFactory
+from pyminx.moves.mover_factory import MinxMoverFactory
 
 class PGView:
     """ pygame view """
@@ -12,6 +14,11 @@ class PGView:
         self.screen = pygame.display.set_mode((1200,780))
         pygame.display.set_caption(title)
         self.bgcolor = (32,32,32)
+
+        factory = MinxFactory()
+        facto_mover = MinxMoverFactory()
+        self.minx = factory.make(title)
+        self.mover = facto_mover.make(title)
         
     def run(self):
         while True:

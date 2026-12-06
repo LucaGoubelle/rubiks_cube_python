@@ -11,10 +11,6 @@ class PygameMegaminxView(PGView):
     def __init__(self, title):
         super().__init__(title)
         self.pg_draw_mega = PGMegaminxDrawer()
-        factory = MinxFactory()
-        facto_mover = MinxMoverFactory()
-        self.minx = factory.make("megaminx")
-        self.mover = facto_mover.make("megaminx")
         
     def _render(self):
         self.pg_draw_mega.draw(self.screen, self.minx)

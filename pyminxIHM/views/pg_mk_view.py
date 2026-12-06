@@ -9,8 +9,6 @@ class PygameMasterKilominxView(PGView):
     def __init__(self, title):
         super().__init__(title)
         self.drawer = PGMasterKilominxDrawer()
-        factory = MinxFactory()
-        self.minx = factory.make("master_kilominx")
         
     def _render(self):
         self.drawer.draw(self.screen, self.minx)

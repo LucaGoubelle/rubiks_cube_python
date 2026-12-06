@@ -19,5 +19,5 @@ class MinxMoverFactory:
         match puzzle_type:
             case "kilominx": return KilominxMover()
             case "megaminx": return MegaminxMover()
-            case "masterKilominx": return MasterKilominxMover()
+            case "master_kilominx": return MasterKilominxMover()
             case _: return MegaminxMover()
