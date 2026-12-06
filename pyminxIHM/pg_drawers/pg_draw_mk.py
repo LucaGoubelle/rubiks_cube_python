@@ -2,15 +2,11 @@
 from pyminxIHM.helpers.graphic_config_importer import GraphicConfigImporter
 from pyminxIHM.pg_drawers.minx_pg_drawer import MinxPGDrawer
 
-
 class PGMasterKilominxDrawer(MinxPGDrawer):
     """ pygame master kilominx drawer """
     
     def __init__(self):
         self.polygons_config = GraphicConfigImporter().load("res/configs/graphics/mk_graphics.json")
-
-    def _draw_body(self, screen):
-        pass
     
     def _draw_front(self, screen, face):
         for i in range(len(self.polygons_config["front_polygons"][0])):

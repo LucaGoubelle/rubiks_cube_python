@@ -16,3 +16,5 @@ class MinxPGDrawer:
     def _draw_sticker(self, screen, elem, pts):
         pygame.draw.polygon(screen, elem, pts)
         pygame.draw.polygon(screen, (0,0,0), pts, 3)
+
+    def _draw_body(self, screen): pass
