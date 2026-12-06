@@ -1,7 +1,9 @@
 """ entry point for pygame """
+import sys
 from pyrubikIHM.pg_view_factory import PGViewFactory
 
-SIZE: int = 7
+SIZE: int = int(sys.argv[1]) if len(sys.argv) > 1 else 3
+
 facto_pg = PGViewFactory()
 pg_view = facto_pg.make(SIZE)
         

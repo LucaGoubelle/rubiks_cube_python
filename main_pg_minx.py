@@ -1,7 +1,8 @@
 """ entry point for pygame minx """
+import sys
 from pyminxIHM.pg_view_factory import PGMinxViewFactory
 
-TYPE: str = "kilominx"
+TYPE: str = sys.argv[1] if len(sys.argv) > 1 else "kilominx"
 
 facto_pg = PGMinxViewFactory()
 pg_view = facto_pg.make(TYPE)
