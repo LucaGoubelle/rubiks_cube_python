@@ -1,7 +1,7 @@
 """ entry point for pygame minx """
 from pyminxIHM.pg_view_factory import PGMinxViewFactory
 
-TYPE: str = "master_kilominx"
+TYPE: str = "megaminx"
 
 facto_pg = PGMinxViewFactory()
 pg_view = facto_pg.make(TYPE)
