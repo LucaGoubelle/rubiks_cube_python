@@ -40,8 +40,10 @@ class MegaminxMover(MinxMover):
             case "xr": return self.axis_moves.move_xr(minx)
             
             case "y": return self.axis_moves.move_y(minx)
+            case "y'": return self.axis_moves.move_y_prime(minx)
             
             case "z": return self.axis_moves.move_z(minx)
+            case "z'": return self.axis_moves.move_z_prime(minx)
             
             case "D++": return self.scramble_moves.move_DPP(minx)
             case "D+": return self.scramble_moves.move_DP(minx)

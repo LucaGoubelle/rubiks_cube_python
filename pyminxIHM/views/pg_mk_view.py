@@ -1,5 +1,6 @@
 """ pygame master kilominx view """
-from pyminx.data.minx_factory import MinxFactory
+import pygame
+
 from pyminxIHM.pg_drawers.pg_draw_mk import PGMasterKilominxDrawer
 from pyminxIHM.views.pg_view import PGView
 
@@ -14,4 +15,13 @@ class PygameMasterKilominxView(PGView):
         self.drawer.draw(self.screen, self.minx)
 
     def _handle_events(self, event):
-        pass
+        if event.type == pygame.KEYDOWN:
+            match event.key:
+                case pygame.K_k:
+                    self.minx = self.mover.simple_move(self.minx, "U")
+                case pygame.K_m:
+                    self.minx = self.mover.simple_move(self.minx, "U'")
+                case pygame.K_LEFT:
+                    self.minx = self.mover.simple_move(self.minx, "y")
+                case pygame.K_RIGHT:
+                    self.minx = self.mover.simple_move(self.minx, "y'")

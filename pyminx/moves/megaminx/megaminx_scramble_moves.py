@@ -1,8 +1,9 @@
 """ scrambling moves """
 from pyminx.data.models.megaminx import Megaminx
+from pyminx.moves.megaminx.megaminx_moves import MegaminxMoves
 
 
-class MegaminxScrambleMoves:
+class MegaminxScrambleMoves(MegaminxMoves):
     """
     megaminx scramble moves
     provide scrambling moves like:
