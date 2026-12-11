@@ -21,3 +21,16 @@ Which name_puzzle is:
 - kilominx
 - megaminx
 - master_kilominx
+
+## COMMANDS CUBE (PYGAME)
+
+Use keyboard keys to move puzzle :
+
+- K / M : Move Up Face
+- Q / D : Move Down Face
+- Z / S : Move Left Face
+- O / L : Move Right Face
+- F / J : Move Front Face
+- G / H : Move Back Face
+- LEFT / RIGHT : Move Y axis
+- 0 / 1 : Load / Save Cube to JSON
