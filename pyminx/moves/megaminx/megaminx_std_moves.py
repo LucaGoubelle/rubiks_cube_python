@@ -1,4 +1,5 @@
-""" megaminx std moves """
+""" megaminx std moves 
+@author: LucaGoubelle """
 from pyminx.data.models.megaminx import Megaminx
 from pyminx.moves.megaminx.megaminx_moves import MegaminxMoves
 
@@ -11,7 +12,6 @@ class MegaminxSTDMoves(MegaminxMoves):
     - L => left face
     - R => right face
     - F => front face
-    @author: LucaGoubelle
     """
 
     def move_U(self, minx: Megaminx) -> Megaminx:
@@ -139,5 +139,42 @@ class MegaminxSTDMoves(MegaminxMoves):
         return minx
     
     def move_F(self, minx: Megaminx) -> Megaminx:
-        #TODO: implement this
+        minx.front = self.rh.rotate(minx.front)
+        
+        newUp = self.rh.copy_face(minx.up)
+        newLeft = self.rh.copy_face(minx.left)
+        newRight = self.rh.copy_face(minx.right)
+        newDL = self.rh.copy_face(minx.down_left)
+        newDR = self.rh.copy_face(minx.down_right)
+        
+        minx.up[0][4] = newLeft[0][2]
+        minx.up[0][5] = newLeft[0][3]
+        minx.up[0][6] = newLeft[0][4]
+        
+        minx.right[0][0] = newUp[0][6]
+        minx.right[0][8] = newUp[0][4]
+        minx.right[0][9] = newUp[0][5]
+        
+        minx.left[0][2] = newDL[0][0]
+        minx.left[0][3] = newDL[0][1]
+        minx.left[0][4] = newDL[0][2]
+        
+        minx.down_left[0][0] = newDR[0][8]
+        minx.down_left[0][1] = newDR[0][9]
+        minx.down_left[0][2] = newDR[0][0]
+        
+        minx.down_right[0][0] = newRight[0][0]
+        minx.down_right[0][8] = newRight[0][8]
+        minx.down_right[0][9] = newRight[0][9]
+
+        return minx
+
+    def move_F_prime(self, minx: Megaminx) -> Megaminx:
+        for _ in range(4):
+            minx = self.move_F(minx)
+        return minx
+
+    def move_F2(self, minx: Megaminx) -> Megaminx:
+        for _ in range(2):
+            minx = self.move_F2(minx)
         return minx

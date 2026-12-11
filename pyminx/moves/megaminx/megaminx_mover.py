@@ -33,8 +33,8 @@ class MegaminxMover(MinxMover):
             case "R2": return self.std_moves.move_R2(minx)
             
             case "F": return self.std_moves.move_F(minx)
-            case "F'": return minx
-            case "F2": return minx
+            case "F'": return self.std_moves.move_F_prime(minx)
+            case "F2": return self.std_moves.move_F2(minx)
             
             case "xl": return self.axis_moves.move_xl(minx)
             case "xr": return self.axis_moves.move_xr(minx)

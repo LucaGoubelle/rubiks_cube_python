@@ -22,5 +22,7 @@ class PygameMegaminxView(PGView):
                 case pygame.K_l: self.minx = self.mover.simple_move(self.minx, "R'")
                 case pygame.K_s: self.minx = self.mover.simple_move(self.minx, "L")
                 case pygame.K_z: self.minx = self.mover.simple_move(self.minx, "L'")
+                case pygame.K_j: self.minx = self.mover.simple_move(self.minx, "F")
+                case pygame.K_f: self.minx = self.mover.simple_move(self.minx, "F'")
                 case pygame.K_LEFT: self.minx = self.mover.simple_move(self.minx, "y")
                 case pygame.K_RIGHT: self.minx = self.mover.simple_move(self.minx, "y'")
