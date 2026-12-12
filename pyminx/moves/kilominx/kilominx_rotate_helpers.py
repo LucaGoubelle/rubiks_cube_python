@@ -1,25 +1,17 @@
-""" rotate helpers """
+""" rotate helpers 
+@author: LucaGoubelle """
 from pyminx.data.models.kilominx import Face
 from pyminx.moves.rotate_helpers import RotateHelpers
 
 class KilominxRotateHelpers(RotateHelpers):
-    """ 
-    kilominx rotate utils 
-    @author: LucaGoubelle
-    """
+    """ kilominx rotate utils """
 
     def gen_empty_face(self) -> Face:
-        """
-        generate an empty kilominx face
-        @author: LucaGoubelle
-        """
+        """ generate an empty kilominx face """
         return [""] * 5
     
     def rotate(self, face: Face) -> Face:
-        """ 
-        rotate a face clockwise 
-        @author: LucaGoubelle
-        """
+        """ rotate a face clockwise """
         new_face: Face = self.gen_empty_face()
 
         new_face[0] = face[4]
@@ -31,10 +23,7 @@ class KilominxRotateHelpers(RotateHelpers):
         return new_face
 
     def rotate_async(self, face: Face) -> Face:
-        """ 
-        rotate a face counter-clockwise 
-        @author: LucaGoubelle
-        """
+        """ rotate a face counter-clockwise """
         new_face: Face = self.gen_empty_face()
 
         new_face[0] = face[1]
@@ -46,30 +35,20 @@ class KilominxRotateHelpers(RotateHelpers):
         return new_face
 
     def rotate_twice(self, face: Face) -> Face:
-        """ 
-        rotate a face clockwise twice 
-        @author: LucaGoubelle
-        """
+        """ rotate a face clockwise twice """
         for _ in range(2):
             face = self.rotate(face)
         return face
 
     def rotate_async_twice(self, face: Face) -> Face:
-        """ 
-        rotate a face counter-clockwise twice 
-        @author: LucaGoubelle
-        """
+        """ rotate a face counter-clockwise twice """
         for _ in range(2):
             face = self.rotate_async(face)
         return face
 
     def transfert(self, face: Face, new_face: Face) -> Face:
-        """
-        transfert a face on another face,
-        if the face contain empty string,
-        the index are ignored (old string remain)
-        @author: LucaGoubelle
-        """
+        """ transfert a face on another face, if the face contain empty string,
+        the index are ignored (old string remain) """
         for i in range(len(face)):
             face[i] = new_face[i] if new_face[i] != "" else face[i]
         return face

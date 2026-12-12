@@ -1,21 +1,16 @@
-""" kilominx axis moves """
+""" kilominx axis moves 
+@author: LucaGoubelle """
 from pyminx.data.models.kilominx import Kilominx
 from pyminx.moves.kilominx.kilominx_moves import KilominxMoves
 
 class KilominxAxisMoves(KilominxMoves):
-    """ 
-    kilominx axis moves 
-    @author: LucaGoubelle
-    """
+    """ kilominx axis moves """
     
     def __init__(self):
         super().__init__()
 
     def move_y(self, minx: Kilominx) -> Kilominx:
-        """
-        rotate all the kilominx on y axis
-        @author: LucaGoubelle
-        """
+        """ rotate all the kilominx on y axis """
         minx.up = self.rh.rotate(minx.up)
         minx.down = self.rh.rotate_async(minx.down)
 
@@ -46,11 +41,7 @@ class KilominxAxisMoves(KilominxMoves):
         return minx
 
     def move_y_prime(self, minx: Kilominx) -> Kilominx:
-        """
-        rotate all the kilominx on y axis
-        in counter clockwise
-        @author: LucaGoubelle
-        """
+        """ rotate all the kilominx on y axis in counter clockwise """
         for _ in range(4):
             minx = self.move_y(minx)
         return minx

@@ -1,4 +1,5 @@
-
+""" megaminx axis moves 
+@author: LucaGoubelle """
 from pyminx.data.models.megaminx import Megaminx
 from pyminx.moves.megaminx.megaminx_moves import MegaminxMoves
 

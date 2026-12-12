@@ -1,25 +1,17 @@
-""" megaminx rotate helpers """
+""" megaminx rotate helpers 
+@author: LucaGoubelle """
 from pyminx.data.models.megaminx import Face
 from pyminx.moves.rotate_helpers import RotateHelpers
 
 class MegaminxRotateHelper(RotateHelpers):
-    """
-    megaminx rotate helper
-    @author: LucaGoubelle
-    """
+    """ megaminx rotate helper """
     
     def gen_empty_face(self) -> Face:
-        """
-        generate an empty megaminx face
-        @author: LucaGoubelle
-        """
+        """ generate an empty megaminx face """
         return [[""] * 10, [""]]
     
     def rotate(self, face: Face) -> Face:
-        """
-        rotate a face clockwise
-        @author: LucaGoubelle
-        """
+        """ rotate a face clockwise """
         new_face: Face = self.gen_empty_face()
         
         new_face[0][0] = face[0][8]
@@ -38,10 +30,7 @@ class MegaminxRotateHelper(RotateHelpers):
         return new_face
     
     def rotate_async(self, face: Face) -> Face:
-        """
-        rotate a face counter-clockwise
-        @author: LucaGoubelle
-        """
+        """ rotate a face counter-clockwise """
         new_face: Face = self.gen_empty_face()
         
         new_face[0][0] = face[0][2]
@@ -60,46 +49,31 @@ class MegaminxRotateHelper(RotateHelpers):
         return new_face
     
     def rotate_twice(self, face: Face) -> Face:
-        """
-
-        @author: LucaGoubelle
-        """
+        """ rotate twice """
         for _ in range(2):
             face = self.rotate(face)
         return face
     
     def rotate_twice_async(self, face: Face) -> Face:
-        """
-
-        @author: LucaGoubelle
-        """
+        """ rotate twice async """
         for _ in range(2):
             face = self.rotate_async(face)
         return face
     
     def rotate_three(self, face: Face) -> Face:
-        """
-
-        @author: LucaGoubelle
-        """
+        """ rotate three """
         for _ in range(3):
             face = self.rotate(face)
         return face
     
     def rotate_three_async(self, face: Face) -> Face:
-        """
-
-        @author: LucaGoubelle
-        """
+        """ rotate three async """
         for _ in range(3):
             face = self.rotate_async(face)
         return face
     
     def transfert(self, face: Face, new_face: Face) -> Face:
-        """
-        transfert a face on another face
-        @author: LucaGoubelle
-        """
+        """ transfert a face on another face """
         size_round1: int = len(face[0])
         for i in range(size_round1):
             face[0][i] = new_face[0][i] if new_face[0][i] else face[0][i]

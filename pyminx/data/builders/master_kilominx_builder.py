@@ -1,20 +1,18 @@
-""" master kilominx builder """
+""" master kilominx builder 
+@author: LucaGoubelle """
 from pyminx.data.models.master_kilominx import MasterKilominx
 from pyminx.exceptions.minx_builder_exception import MinxBuilderException
 
 
 class MasterKilominxBuilder:
-    """ 
-    master kilominx builder, 
-    build a full master kilominx puzzle 
-    @author: LucaGoubelle
-    """
+    """ master kilominx builder, build a full master kilominx puzzle """
 
     def __init__(self):
         self.round1 = 15
         self.round2 = 5
 
     def build(self):
+        """ build a full master kilominx puzzle """
         try:
             return MasterKilominx(
                 [["grey"] * self.round1, ["grey"] * self.round2],

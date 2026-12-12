@@ -1,4 +1,5 @@
-""" kilominx ulfr moves """
+""" kilominx ulfr moves 
+@author: LucaGoubelle """
 from pyminx.data.models.kilominx import Kilominx
 from pyminx.moves.kilominx.kilominx_moves import KilominxMoves
 
@@ -10,7 +11,6 @@ class KilominxULRFMoves(KilominxMoves):
     - L => left face
     - R => right face
     - F => front face
-    @author: LucaGoubelle
     """
     
     def __init__(self):

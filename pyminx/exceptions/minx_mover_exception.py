@@ -1,4 +1,5 @@
-""" minx mover exception """
+""" minx mover exception 
+@author: LucaGoubelle """
 
 
 class MinxMoverException(Exception):

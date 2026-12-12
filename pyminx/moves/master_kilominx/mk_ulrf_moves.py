@@ -1,12 +1,11 @@
-""" mk ulrf moves """
+""" mk ulrf moves 
+@author: LucaGoubelle """
 from pyminx.data.models.master_kilominx import MasterKilominx
 from pyminx.moves.master_kilominx.mk_moves import MasterKilominxMoves
 
 
 class MasterKilominxULRFMoves(MasterKilominxMoves):
-    """
-    mk ulrf moves
-    """
+    """ mk ulrf moves """
     
     def __init__(self):
         super().__init__()
@@ -37,6 +36,7 @@ class MasterKilominxULRFMoves(MasterKilominxMoves):
         return minx
 
     def move_U_prime(self, minx: MasterKilominx) -> MasterKilominx:
+        """ move U prime """
         for _ in range(4):
             minx = self.move_U(minx)
         return minx

@@ -1,28 +1,20 @@
-""" abs class for minx puzzles mover """
+""" abs class for minx puzzles mover 
+@author: LucaGoubelle """
 from pyminx.data.models.minx import Minx
 from pyminx.exceptions.minx_mover_exception import MinxMoverException
 
 
 class MinxMover:
-    """
-    abstract class for minx's puzzles mover
-    @author: LucaGoubelle
-    """
+    """ abstract class for minx's puzzles mover """
 
     def simple_move(self, minx: Minx, mv: str) -> Minx:
-        """
-        move the puzzle with a specific axis in param (mv)
-        return the puzzle by default if no match
-        @author: LucaGoubelle
-        """
+        """ move the puzzle with a specific axis in param (mv)
+        return the puzzle by default if no match """
         raise NotImplementedError()
 
     def multi_moves(self, minx: Minx, mvs: str) -> Minx:
-        """
-        move the puzzle multiple times with a specific sequence (string mvs)
-        return the altered puzzle
-        @author: LucaGoubelle
-        """
+        """ move the puzzle multiple times with a specific sequence (string mvs)
+        return the altered puzzle """
         try:
             mv_lst = mvs.split(" ")
             for mv in mv_lst:

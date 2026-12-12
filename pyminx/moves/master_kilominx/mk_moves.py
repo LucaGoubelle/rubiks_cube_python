@@ -1,4 +1,5 @@
-""" master kilominx mother class """
+""" master kilominx mother class 
+@author: LucaGoubelle """
 from pyminx.moves.master_kilominx.mk_rotate_helpers import MasterKilominxRotateHelpers
 
 

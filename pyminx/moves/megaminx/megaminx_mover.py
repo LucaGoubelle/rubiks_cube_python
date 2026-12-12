@@ -1,4 +1,5 @@
-""" megaminx mover """
+""" megaminx mover 
+@author: LucaGoubelle """
 from pyminx.data.models.megaminx import Megaminx
 from pyminx.moves.minx_mover import MinxMover
 from pyminx.moves.megaminx.megaminx_down_moves import MegaminxDownMoves

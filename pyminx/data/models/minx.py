@@ -1,8 +1,6 @@
-""" mother class for minx puzzles """
+""" mother class for minx puzzles 
+@author: LucaGoubelle """
 
 
 class Minx:
-    """ 
-    mother abstract class for minx type puzzle
-    @author: LucaGoubelle
-    """
+    """ mother abstract class for minx type puzzle """

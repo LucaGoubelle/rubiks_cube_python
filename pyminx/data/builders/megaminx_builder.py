@@ -1,19 +1,17 @@
-""" megaminx builder """
+""" megaminx builder 
+@author: LucaGoubelle """
 from pyminx.data.models.megaminx import Megaminx
 from pyminx.exceptions.minx_builder_exception import MinxBuilderException
 
 
 class MegaminxBuilder:
-    """ 
-    megaminx builder, 
-    build a full megaminx puzzle 
-    @author: LucaGoubelle
-    """
+    """ megaminx builder, build a full megaminx puzzle """
     
     def __init__(self):
         self.round1 = 10
     
     def build(self) -> Megaminx:
+        """ build a full megaminx puzzle """
         try:
             return Megaminx(
                 [["grey"] * self.round1, ["grey"]],

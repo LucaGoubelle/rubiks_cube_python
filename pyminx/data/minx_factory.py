@@ -1,4 +1,5 @@
-""" minx factory """
+""" minx factory 
+@author: LucaGoubelle """
 from pyminx.data.models.minx import Minx
 from pyminx.data.builders.kilominx_builder import KilominxBuilder
 from pyminx.data.builders.megaminx_builder import MegaminxBuilder
@@ -14,10 +15,7 @@ class MinxFactory:
         self.mk_builder = MasterKilominxBuilder()
 
     def make(self, puzzle_type: str) -> Minx:
-        """
-        make a puzzle based on the 'puzzle_type' parametter
-        @author: LucaGoubelle
-        """
+        """ make a puzzle based on the 'puzzle_type' parametter """
         match puzzle_type:
             case "kilominx": return self.kilo_builder.build()
             case "megaminx": return self.mega_builder.build()

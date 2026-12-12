@@ -1,4 +1,5 @@
-""" mover factory """
+""" mover factory 
+@author: LucaGoubelle """
 from pyminx.moves.minx_mover import MinxMover
 from pyminx.moves.kilominx.kilominx_mover import KilominxMover
 from pyminx.moves.megaminx.megaminx_mover import MegaminxMover
@@ -6,16 +7,10 @@ from pyminx.moves.master_kilominx.mk_mover import MasterKilominxMover
 
 
 class MinxMoverFactory:
-    """ 
-    mover factory
-    @author: LucaGoubelle
-    """
+    """  mover factory """
     
     def make(self, puzzle_type: str) -> MinxMover:
-        """
-        make a mover object depending on puzzle_type argument
-        @author: LucaGoubelle
-        """
+        """ make a mover object depending on puzzle_type argument """
         match puzzle_type:
             case "kilominx": return KilominxMover()
             case "megaminx": return MegaminxMover()

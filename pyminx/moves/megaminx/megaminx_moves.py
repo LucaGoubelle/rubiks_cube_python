@@ -1,4 +1,5 @@
-""" megaminx move mother class """
+""" megaminx move mother class 
+@author: LucaGoubelle """
 from pyminx.moves.megaminx.megaminx_rotate_helpers import MegaminxRotateHelper
 
 class MegaminxMoves:

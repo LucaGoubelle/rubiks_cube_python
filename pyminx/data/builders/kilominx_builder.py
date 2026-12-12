@@ -1,19 +1,17 @@
-""" kilominx builder"""
+""" kilominx builder 
+@author: LucaGoubelle """
 from pyminx.data.models.kilominx import Kilominx
 from pyminx.exceptions.minx_builder_exception import MinxBuilderException
 
 
 class KilominxBuilder:
-    """ 
-    kilominx builder, 
-    build a full kilominx puzzle 
-    @author: LucaGoubelle
-    """
+    """  kilominx builder, build a full kilominx puzzle """
 
     def __init__(self):
         self.round1 = 5
 
     def build(self) -> Kilominx:
+        """ build a full kilominx puzzle """
         try:
             return Kilominx(
                 ["grey"] * self.round1,

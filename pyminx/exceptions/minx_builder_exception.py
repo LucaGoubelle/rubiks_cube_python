@@ -1,4 +1,5 @@
-""" minx builder exception """
+""" minx builder exception 
+@author: LucaGoubelle """
 
 class MinxBuilderException(Exception):
     """ minx builder exception """

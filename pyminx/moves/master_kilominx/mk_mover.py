@@ -1,4 +1,5 @@
-""" mk mover """
+""" mk mover 
+@author: LucaGoubelle """
 from pyminx.data.models.master_kilominx import MasterKilominx
 from pyminx.moves.minx_mover import MinxMover
 from pyminx.moves.master_kilominx.mk_axis_moves import MasterKilominxAxisMoves
@@ -6,10 +7,7 @@ from pyminx.moves.master_kilominx.mk_ulrf_moves import MasterKilominxULRFMoves
 
 
 class MasterKilominxMover(MinxMover):
-    """
-    master kilominx mover
-    @author: LucaGoubelle
-    """
+    """ master kilominx mover """
 
     def __init__(self):
         self.ulrf_moves = MasterKilominxULRFMoves()

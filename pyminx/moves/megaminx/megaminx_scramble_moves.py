@@ -1,4 +1,5 @@
-""" scrambling moves """
+""" scrambling moves 
+@author: LucaGoubelle """
 from pyminx.data.models.megaminx import Megaminx
 from pyminx.moves.megaminx.megaminx_moves import MegaminxMoves
 
@@ -10,7 +11,6 @@ class MegaminxScrambleMoves(MegaminxMoves):
     - DPP => D++
     - DMM => D--
     - etc...
-    @author: LucaGoubelle
     """
 
     def move_DPP(self, minx: Megaminx) -> Megaminx:

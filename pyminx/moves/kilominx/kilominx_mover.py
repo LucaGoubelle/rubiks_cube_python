@@ -1,4 +1,5 @@
-""" kilominx mover """
+""" kilominx mover 
+@author: LucaGoubelle """
 from pyminx.data.models.kilominx import Kilominx
 from pyminx.moves.minx_mover import MinxMover
 from pyminx.moves.kilominx.kilominx_axis_moves import KilominxAxisMoves
@@ -6,11 +7,7 @@ from pyminx.moves.kilominx.kilominx_ulfr_moves import KilominxULRFMoves
 
 
 class KilominxMover(MinxMover):
-    """ 
-    kilominx mover object,
-    provide moving puzzle methods
-    @author: LucaGoubelle
-    """
+    """ kilominx mover object, provide moving puzzle methods """
 
     def __init__(self):
         self.ulrf_moves = KilominxULRFMoves()

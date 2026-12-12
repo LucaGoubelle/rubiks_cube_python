@@ -1,4 +1,5 @@
-""" mk axis moves """
+""" mk axis moves 
+@author: LucaGoubelle """
 from pyminx.moves.master_kilominx.mk_moves import MasterKilominxMoves
 from pyminx.data.models.master_kilominx import MasterKilominx
 

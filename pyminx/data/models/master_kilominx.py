@@ -1,15 +1,12 @@
-""" master kilominx """
+""" master kilominx 
+@author: LucaGoubelle """
 from typing import List
 from pyminx.data.models.minx import Minx
 
 Face = List[List[str]]
 
 class MasterKilominx(Minx):
-    """ 
-    master kilominx data model, 
-    each faces is a list of list of string (size 15 _ 5) 
-    @author: LucaGoubelle
-    """
+    """ master kilominx data model, each faces is a list of list of string (size 15 _ 5) """
 
     def __init__(self,
         up: Face, front: Face, left: Face, right: Face, 

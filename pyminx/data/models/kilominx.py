@@ -1,4 +1,5 @@
-""" megaminx data model """
+""" megaminx data model 
+@author: LucaGoubelle """
 from typing import List
 from pyminx.data.models.minx import Minx
 
@@ -6,10 +7,7 @@ Face = List[str]
 
 
 class Kilominx(Minx):
-    """ 
-    kilominx data model, each faces is a list of string (size 5) 
-    @author: LucaGoubelle
-    """
+    """ kilominx data model, each faces is a list of string (size 5) """
 
     def __init__(self,
         up: Face, front: Face, left: Face, right: Face, 

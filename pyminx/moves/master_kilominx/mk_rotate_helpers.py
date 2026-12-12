@@ -1,18 +1,13 @@
-""" mk rotate helpers """
+""" mk rotate helpers 
+@author: LucaGoubelle """
 from pyminx.data.models.master_kilominx import Face
 from pyminx.moves.rotate_helpers import RotateHelpers
 
 class MasterKilominxRotateHelpers(RotateHelpers):
-    """
-    master kilominx rotate helpers
-    @author: LucaGoubelle
-    """
+    """ master kilominx rotate helpers """
 
     def gen_empty_face(self) -> Face:
-        """
-        generate an empty master-kilominx face
-        @author: LucaGoubelle
-        """
+        """ generate an empty master-kilominx face """
         return [[""] * 15, [""] * 5]
     
     def rotate(self, face: Face) -> Face:
@@ -76,11 +71,8 @@ class MasterKilominxRotateHelpers(RotateHelpers):
         return face
 
     def transfert(self, face: Face, new_face: Face) -> Face:
-        """
-        transfert a face on another face,
-        element of newFace are ignored if empty string
-        @author: LucaGoubelle
-        """
+        """ transfert a face on another face,
+        element of newFace are ignored if empty string """
         for i in range(len(face[0])):
             face[0][i] = new_face[0][i] if new_face[0][i] != "" else face[0][i]
         for j in range(len(face[1])):
