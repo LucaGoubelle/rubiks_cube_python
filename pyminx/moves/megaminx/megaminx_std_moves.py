@@ -8,7 +8,6 @@ class MegaminxSTDMoves(MegaminxMoves):
     megaminx standard moves
     provide moves for:
     - U => up face
-    - D => down face
     - L => left face
     - R => right face
     - F => front face
@@ -50,11 +49,6 @@ class MegaminxSTDMoves(MegaminxMoves):
         for _ in range(2):
             minx = self.move_U(minx)
         return minx
-    
-    def move_D(self, minx: Megaminx) -> Megaminx:
-        #TODO: implement this
-        return minx
-    
     
     def move_L(self, minx: Megaminx) -> Megaminx:
         minx.left = self.rh.rotate(minx.left)

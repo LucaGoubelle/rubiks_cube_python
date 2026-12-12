@@ -1,6 +1,7 @@
 """ megaminx mover """
 from pyminx.data.models.megaminx import Megaminx
 from pyminx.moves.minx_mover import MinxMover
+from pyminx.moves.megaminx.megaminx_down_moves import MegaminxDownMoves
 from pyminx.moves.megaminx.megaminx_axis_moves import MegaminxAxisMoves
 from pyminx.moves.megaminx.megaminx_std_moves import MegaminxSTDMoves
 from pyminx.moves.megaminx.megaminx_scramble_moves import MegaminxScrambleMoves
@@ -12,6 +13,7 @@ class MegaminxMover(MinxMover):
     def __init__(self):
         self.std_moves = MegaminxSTDMoves()
         self.axis_moves = MegaminxAxisMoves()
+        self.down_move = MegaminxDownMoves()
         self.scramble_moves = MegaminxScrambleMoves()
 
     def simple_move(self, minx: Megaminx, mv: str) -> Megaminx:
@@ -20,9 +22,9 @@ class MegaminxMover(MinxMover):
             case "U'": return self.std_moves.move_U_prime(minx)
             case "U2": return self.std_moves.move_U2(minx)
             
-            case "D": return self.std_moves.move_D(minx)
-            case "D'": return minx
-            case "D2": return minx
+            case "D": return self.down_move.move_D(minx)
+            case "D'": return self.down_move.move_D_prime(minx)
+            case "D2": return self.down_move.move_D2(minx)
             
             case "L": return self.std_moves.move_L(minx)
             case "L'": return self.std_moves.move_L_prime(minx)

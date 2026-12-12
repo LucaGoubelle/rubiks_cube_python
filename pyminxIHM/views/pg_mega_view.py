@@ -18,6 +18,8 @@ class PygameMegaminxView(PGView):
             match event.key:
                 case pygame.K_k: self.minx = self.mover.simple_move(self.minx, "U")
                 case pygame.K_m: self.minx = self.mover.simple_move(self.minx, "U'")
+                case pygame.K_d: self.minx = self.mover.simple_move(self.minx, "D")
+                case pygame.K_q: self.minx = self.mover.simple_move(self.minx, "D'")
                 case pygame.K_o: self.minx = self.mover.simple_move(self.minx, "R")
                 case pygame.K_l: self.minx = self.mover.simple_move(self.minx, "R'")
                 case pygame.K_s: self.minx = self.mover.simple_move(self.minx, "L")
