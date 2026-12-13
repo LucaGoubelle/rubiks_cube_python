@@ -1,4 +1,5 @@
-
+""" moves mother class 
+@author: LucaGoubelle """
 from pyrubik.moves.helpers.move_helpers import MoveHelpers
 
 class Moves:

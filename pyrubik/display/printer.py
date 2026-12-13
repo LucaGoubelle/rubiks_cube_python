@@ -1,3 +1,5 @@
+""" print a cube on console
+@author: LucaGoubelle """
 from typing import List
 
 from pyrubik.display.ansi_colors import HMAP_COLOR
@@ -7,17 +9,11 @@ from pyrubik.exceptions.cube_printer_exception import CubePrinterException
 Row = List[str]
 
 class CubePrinter:
-    """ 
-    print a cube on console 
-    @author: LucaGoubelle
-    """
+    """ print a cube on console """
 
     def print_cube(self, cube: Cube) -> None:
-        """
-        print a cube object on the console
-        raise a CubePrinterException if wrong parametters
-        @author: LucaGoubelle
-        """
+        """ print a cube object on the console,
+        raise a CubePrinterException if wrong parametters """
         try:
             content: str = ""
             for row in cube.up:
@@ -32,6 +28,7 @@ class CubePrinter:
             raise CubePrinterException() from exc
 
     def _print_up_down(self, row: Row) -> str:
+        """ print row up / down """
         content: str = ""
         for _ in row:
             content += " "
@@ -41,11 +38,9 @@ class CubePrinter:
         return content
 
     def _print_lfrb(self, 
-        row_l: Row, 
-        row_f: Row, 
-        row_r: Row, 
-        row_b: Row
+        row_l: Row, row_f: Row, row_r: Row, row_b: Row
     ) -> str:
+        """ print row left / right / front / back """
         content: str = ""
         for elem in row_l:
             content += HMAP_COLOR[elem]

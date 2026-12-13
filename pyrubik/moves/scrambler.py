@@ -1,3 +1,5 @@
+""" scrambler for cube
+@author: LucaGoubelle """
 from typing import List
 from random import randint
 

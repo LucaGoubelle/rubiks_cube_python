@@ -1,3 +1,5 @@
+""" JSON Save Handler
+@author: LucaGoubelle """
 import json
 from typing import Any
 from pyrubik.data.cube import Cube
@@ -10,10 +12,7 @@ class JSONSaveHandler:
         self.filepath = "res/data/json/"
         
     def load(self, filename: str) -> Cube:
-        """ 
-        load cube save (.json file)
-        @author: LucaGoubelle
-        """
+        """ load cube save (.json file) """
         try:
             fullpath: str = self.filepath+filename
             with open(fullpath, "r") as file:
@@ -26,10 +25,7 @@ class JSONSaveHandler:
             raise SaveHandlerException() from exc
         
     def save(self, filename: str, cube: Cube) -> str:
-        """
-        save cube to .json file
-        @author: LucaGoubelle
-        """
+        """ save cube to .json file """
         try:
             fullpath: str = self.filepath+filename
             data: dict[str, Any] = cube.to_dict()

@@ -1,4 +1,5 @@
-""" standard moves """
+""" standard moves 
+@author: LucaGoubelle """
 from pyrubik.data.cube import Cube, Face
 from pyrubik.moves.moves import Moves
 

@@ -10,10 +10,7 @@ class DSVSaveHandler:
         self.delimiter = ";"
     
     def load(self, filename: str) -> Cube:
-        """ 
-        load cube save (.dsv file)
-        @author: LucaGoubelle
-        """
+        """ load cube save (.dsv file) """
         try:
             fullpath: str = self.filepath+filename
             with open(fullpath, "r") as file:
@@ -35,10 +32,7 @@ class DSVSaveHandler:
             raise SaveHandlerException from exc
     
     def save(self, filename: str, cube: Cube) -> None:
-        """
-        save cube to .dsv file
-        @author: LucaGoubelle
-        """
+        """ save cube to .dsv file """
         try:
             fullpath: str = self.filepath+filename
 

@@ -1,4 +1,5 @@
-""" axis moves """
+""" axis moves 
+@author: LucaGoubelle """
 from copy import deepcopy
 
 from pyrubik.data.cube import Cube, Face

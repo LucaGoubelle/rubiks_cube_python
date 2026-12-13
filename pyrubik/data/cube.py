@@ -1,3 +1,5 @@
+""" Rubik cube Model 
+@author: LucaGoubelle """
 from typing import List
 
 Face = List[List[str]]

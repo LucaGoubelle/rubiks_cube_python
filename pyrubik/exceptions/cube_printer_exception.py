@@ -1,4 +1,5 @@
-""" cube printer exception """
+""" cube printer exception 
+@author: LucaGoubelle """
 
 class CubePrinterException(Exception):
     """ cube printer exception """

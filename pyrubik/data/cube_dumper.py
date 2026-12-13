@@ -1,4 +1,5 @@
-""" cube dumper """
+""" cube dumper 
+@author: LucaGoubelle """
 import json
 import xmltodict
 from pyrubik.data.cube import Cube

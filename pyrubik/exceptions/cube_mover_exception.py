@@ -1,4 +1,5 @@
-""" cube mover exception """
+""" cube mover exception 
+@author: LucaGoubelle """
 
 class CubeMoverException(Exception):
     """ cube mover exception """

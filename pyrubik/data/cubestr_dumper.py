@@ -1,12 +1,9 @@
-""" cubestr dumper """
+""" cubestr dumper 
+@author: LucaGoubelle """
 from pyrubik.data.cube import Cube
 
 class CubestrDumper:
-    """
-    dump cube to string letters color format
-    
-    @author: LucaGoubelle
-    """
+    """ dump cube to string letters color format """
     
     def __init__(self):
         self.hmap = {
@@ -19,10 +16,7 @@ class CubestrDumper:
         }
         
     def _encode_face(self, face):
-        """
-        encode face with char dict in self
-        @author: LucaGoubelle
-        """
+        """ encode face with char dict in self """
         content: str = ""
         for row in face:
             for elem in row:
@@ -41,8 +35,6 @@ class CubestrDumper:
         YYOYOBRBW_ //left face
         OWRYRYBGW_ //right face
         YWBGWOROY //down face
-        
-        @author: LucaGoubelle
         """
         content: str = ""
         content += self._encode_face(cube.back) + "_"

@@ -1,4 +1,5 @@
-""" mover class """
+""" mover class 
+@author: LucaGoubelle """
 from pyrubik.data.cube import Cube
 from pyrubik.exceptions.cube_mover_exception import CubeMoverException
 from pyrubik.moves.axis_moves import AxisMoves

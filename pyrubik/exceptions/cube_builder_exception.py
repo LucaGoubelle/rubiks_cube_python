@@ -1,4 +1,5 @@
-""" cube builder exception """
+""" cube builder exception 
+@author: LucaGoubelle """
 
 class CubeBuilderException(Exception):
     """ cube builder exception """
