@@ -22,11 +22,11 @@ class CentersCaster:
 
     def _get_str_centers(self, color_to_filter: str, centers: Face) -> str:
         """ get binary str from centers """
-        content: str = ""
+        content: list[str] = []
         for row in centers:
             for elem in row:
-                content += "1" if elem == color_to_filter else "0"
-        return content
+                content.append("1" if elem == color_to_filter else "0")
+        return "".join(content)
     
     def cast(self, cube: Cube, face: str, color_to_filter: str) -> str:
         """ cast to centers """

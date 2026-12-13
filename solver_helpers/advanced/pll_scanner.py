@@ -1,6 +1,6 @@
 """ PLL Scanner 
 @author: LucaGoubelle """
-from pyrubik.data.cube import Cube
+from pyrubik.data.cube import Cube, Face
 
 class PLLScanner:
     """ PLL (Permutation Last Layer) Scanner """
@@ -15,21 +15,23 @@ class PLLScanner:
             "white": "W",
         }
         
+    def _scan_part(self, face: Face) -> str:
+        elems: list[str] = []
+        for elem in face[0]:
+            elems.append(self.hmap[elem])
+        return "".join(elems)
+        
     def scan_PLL(self, cube: Cube) -> str:
         """ scan the PLL config on the top face,
         return a string with chars colors
         ( B => blue, R => red, G => green, etc...)
         """
-        result: str = ""
-        for elem in cube.front[0]:
-            result += self.hmap[elem]
-        result += "_"
-        for elem in cube.right[0]:
-            result += self.hmap[elem]
-        result += "_"
-        for elem in cube.back[0]:
-            result += self.hmap[elem]
-        result += "_"
-        for elem in cube.left[0]:
-            result += self.hmap[elem]
-        return result
+        result: list[str] = []
+        result.append(self._scan_part(cube.front))
+        result.append("_")
+        result.append(self._scan_part(cube.right))
+        result.append("_")
+        result.append(self._scan_part(cube.back))
+        result.append("_")
+        result.append(self._scan_part(cube.left))
+        return "".join(result)

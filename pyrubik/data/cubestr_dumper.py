@@ -17,16 +17,14 @@ class CubestrDumper:
         
     def _encode_face(self, face):
         """ encode face with char dict in self """
-        content: str = ""
+        content: list[str] = []
         for row in face:
             for elem in row:
-                content += self.hmap[elem] if elem in self.hmap else "?"
-        return content
+                content.append(self.hmap[elem] if elem in self.hmap else "?")
+        return "".join(content)
         
     def dump(self, cube: Cube) -> str:
-        """
-        dump cube to string letters color format
-        
+        """ dump cube to string letters color format
         example:
         
         WBOOGBOWG_ //back face
@@ -36,11 +34,11 @@ class CubestrDumper:
         OWRYRYBGW_ //right face
         YWBGWOROY //down face
         """
-        content: str = ""
-        content += self._encode_face(cube.back) + "_"
-        content += self._encode_face(cube.up) + "_"
-        content += self._encode_face(cube.front) + "_"
-        content += self._encode_face(cube.left) + "_"
-        content += self._encode_face(cube.right) + "_"
-        content += self._encode_face(cube.down)
-        return ""
+        content: list[str] = []
+        content.append(self._encode_face(cube.back) + "_")
+        content.append(self._encode_face(cube.up) + "_")
+        content.append(self._encode_face(cube.front) + "_")
+        content.append(self._encode_face(cube.left) + "_")
+        content.append(self._encode_face(cube.right) + "_")
+        content.append(self._encode_face(cube.down))
+        return "".join(content)

@@ -1,6 +1,5 @@
 """ scrambler for cube
 @author: LucaGoubelle """
-from typing import List
 from random import randint
 
 from pyrubik.data.cube import Cube
@@ -24,7 +23,7 @@ class CubeScrambler:
     
     def scramble_simple_cube(self, cube: Cube) -> Cube:
         """ scramble simple cube """
-        scrambles: List[str] = [
+        scrambles: list[str] = [
             "U F' D L2 R2 U2 R2 L D R' F2 L2 D' R F D U D2 F L' F2 R2 D2 L' U2",
             "D U' D' U2 D' F L' R2 U2 F2 L' D2 F2 D F D' L R' D' U' D F D' F L'",
             "D' L U L U' D' U R B2 D2 U2 F' L2 D F' L U' D' F2 D' U2 R2 D U D'",
