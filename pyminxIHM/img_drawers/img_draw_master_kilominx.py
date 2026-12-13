@@ -1,12 +1,12 @@
-""" draw master kilominx """
-from PIL import Image, ImageDraw
+""" draw master kilominx 
+@author: LucaGoubelle """
+from PIL import ImageDraw
+
+from pyminxIHM.img_drawers.img_drawer import ImgDrawer
 
 
-class MasterKilominxDrawer:
-    """
-    Master Kilominx drawer
-    @author: LucaGoubelle
-    """
+class MasterKilominxDrawer(ImgDrawer):
+    """ Master Kilominx drawer """
 
     def __init__(self):
         self.front_polygons = [
@@ -165,53 +165,40 @@ class MasterKilominxDrawer:
                 [(335,368), (353,391), (297,421), (297,396)]
             ]
         ]
-    
-    def draw(self, minx):
-        """
-        draw a master-kilominx on a PNG image
-        @author: LucaGoubelle
-        """
-        img = Image.new("RGB", (800, 600), "#323232")
-        img1 = ImageDraw.Draw(img)
-        self._draw_front_face(img1, minx)
-        self._draw_up_face(img1, minx)
-        self._draw_left_face(img1, minx)
-        self._draw_right_face(img1, minx)
-        self._draw_down_left_face(img1, minx)
-        self._draw_down_right_face(img1, minx)
-        img.show()
+        
+    def _draw_body(self): pass
 
-    def _draw_front_face(self, img1, minx):
+    def _draw_front(self, img1: ImageDraw, minx):
         for i in range(len(self.front_polygons[0])):
             img1.polygon(self.front_polygons[0][i], fill=minx.front[0][i], outline="black")
         for i in range(len(self.front_polygons[1])):
             img1.polygon(self.front_polygons[1][i], fill=minx.front[1][i], outline="black")
 
-    def _draw_up_face(self, img1, minx):
+    def _draw_up(self, img1: ImageDraw, minx):
         for i in range(len(self.up_polygons[0])):
             img1.polygon(self.up_polygons[0][i], fill=minx.up[0][i], outline="black")
         for i in range(len(self.up_polygons[1])):
             img1.polygon(self.up_polygons[1][i], fill=minx.up[1][i], outline="black")
 
-    def _draw_left_face(self, img1, minx):
+    def _draw_left(self, img1: ImageDraw, minx):
         for i in range(len(self.left_polygons[0])):
             img1.polygon(self.left_polygons[0][i], fill=minx.left[0][i], outline="black")
         for i in range(len(self.left_polygons[1])):
             img1.polygon(self.left_polygons[1][i], fill=minx.left[1][i], outline="black")
 
-    def _draw_right_face(self, img1, minx):
+    def _draw_right(self, img1: ImageDraw, minx):
         for i in range(len(self.right_polygons[0])):
             img1.polygon(self.right_polygons[0][i], fill=minx.right[0][i], outline="black")
         for i in range(len(self.right_polygons[1])):
             img1.polygon(self.right_polygons[1][i], fill=minx.right[1][i], outline="black")
 
-    def _draw_down_left_face(self, img1, minx):
+    def _draw_down_left(self, img1: ImageDraw, minx):
         for i in range(len(self.downLeft_polygons[0])):
             img1.polygon(self.downLeft_polygons[0][i], fill=minx.down_left[0][i], outline="black")
         for i in range(len(self.downLeft_polygons[1])):
             img1.polygon(self.downLeft_polygons[1][i], fill=minx.down_left[1][i], outline="black")
     
-    def _draw_down_right_face(self, img1, minx):
+    def _draw_down_right(self, img1: ImageDraw, minx):
         for i in range(len(self.downRight_polygons[0])):
             img1.polygon(self.downRight_polygons[0][i], fill=minx.down_right[0][i], outline="black")
         for i in range(len(self.downRight_polygons[1])):

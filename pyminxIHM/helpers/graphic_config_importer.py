@@ -1,3 +1,5 @@
+""" graphic config importer 
+@author: LucaGoubelle """
 import json
 from typing import Any
 

@@ -1,4 +1,5 @@
-""" pygame minx view factory """
+""" pygame minx view factory
+@author: LucaGoubelle """
 from pyminxIHM.views.pg_kilo_view import PygameKilominxView
 from pyminxIHM.views.pg_mega_view import PygameMegaminxView
 from pyminxIHM.views.pg_mk_view import PygameMasterKilominxView

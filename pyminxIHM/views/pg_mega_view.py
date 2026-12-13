@@ -1,3 +1,5 @@
+""" pygame megaminx view 
+@author: LucaGoubelle """
 import pygame
 from pyminxIHM.pg_drawers.pg_draw_megaminx import PGMegaminxDrawer
 from pyminxIHM.views.pg_view import PGView

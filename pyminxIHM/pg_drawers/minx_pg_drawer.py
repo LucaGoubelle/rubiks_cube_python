@@ -1,4 +1,5 @@
-""" minxs pg drawer """
+""" minxs pg drawer
+@author: LucaGoubelle """
 import pygame
 
 class MinxPGDrawer:
@@ -14,7 +15,10 @@ class MinxPGDrawer:
         self._draw_down_right(screen, minx.down_right)
 
     def _draw_sticker(self, screen, elem, pts):
+        """ draw sticker with pygame """
         pygame.draw.polygon(screen, elem, pts)
         pygame.draw.polygon(screen, (0,0,0), pts, 3)
 
-    def _draw_body(self, screen): pass
+    def _draw_body(self, screen): 
+        """ draw shape of puzzle """
+        pass

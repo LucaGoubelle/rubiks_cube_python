@@ -1,4 +1,5 @@
-""" pygame master kilominx drawer """
+""" pygame master kilominx drawer 
+@author: LucaGoubelle """
 from pyminxIHM.helpers.graphic_config_importer import GraphicConfigImporter
 from pyminxIHM.pg_drawers.minx_pg_drawer import MinxPGDrawer
 

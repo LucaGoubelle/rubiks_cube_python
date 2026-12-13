@@ -1,4 +1,5 @@
-
+""" pygame view
+@author: LucaGoubelle """
 import sys
 import pygame
 
@@ -21,6 +22,7 @@ class PGView:
         self.mover = facto_mover.make(title)
         
     def run(self):
+        """ run view """
         while True:
             for event in pygame.event.get():
                 if event.type == pygame.QUIT:
@@ -34,7 +36,9 @@ class PGView:
             self.clock.tick(60)
 
     def _render(self):
+        """ display graphics """
         pass
 
     def _handle_events(self, event):
+        """ handle events """
         pass

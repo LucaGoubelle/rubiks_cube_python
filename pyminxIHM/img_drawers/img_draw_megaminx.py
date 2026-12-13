@@ -1,28 +1,12 @@
-""" draw megaminx """
-from PIL import Image, ImageDraw
+""" draw megaminx 
+@author: LucaGoubelle """
+from PIL import ImageDraw
+
+from pyminxIHM.img_drawers.img_drawer import ImgDrawer
 
 
-class MegaminxDrawer:
-    """
-    megaminx drawer
-    @author: LucaGoubelle
-    """
-
-    def draw(self, minx):
-        """
-        draw a megaminx on PNG image
-        @author: LucaGoubelle
-        """
-        img = Image.new("RGB", (800, 600), "#323232")
-        img1 = ImageDraw.Draw(img)
-        self._draw_body(img1)
-        self._draw_up(img1, minx.up)
-        self._draw_front(img1, minx.front)
-        self._draw_left(img1, minx.left)
-        self._draw_right(img1, minx.right)
-        self._draw_down_left(img1, minx.down_left)
-        self._draw_down_right(img1, minx.down_right)
-        img.show()
+class MegaminxDrawer(ImgDrawer):
+    """ megaminx drawer """
 
     def _draw_body(self, img1: ImageDraw):
         img1.polygon([
@@ -119,4 +103,3 @@ class MegaminxDrawer:
         img1.polygon([[172, 177], [186,181], [163,197], [165,183]], fill=face[0][9])
 
         img1.polygon([[189, 181], [201, 185], [184, 207], [161, 216], [162, 202]], fill=face[1][0])
-

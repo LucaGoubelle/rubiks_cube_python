@@ -1,27 +1,14 @@
-""" draw kilominx """
-from PIL import Image, ImageDraw
+""" draw kilominx 
+@author: LucaGoubelle """
+from PIL import ImageDraw
+
+from pyminxIHM.img_drawers.img_drawer import ImgDrawer
 
 
-class KilominxDrawer:
-    """
-    kilominx drawer
-    @author: LucaGoubelle
-    """
-
-    def draw(self, minx):
-        """
-        draw a kilominx on a PNG image
-        @author: LucaGoubelle
-        """
-        img = Image.new("RGB", (800, 600), "#323232")
-        img1 = ImageDraw.Draw(img)
-        self._draw_up(img1, minx.up)
-        self._draw_front(img1, minx.front)
-        self._draw_left(img1, minx.left)
-        self._draw_right(img1, minx.right)
-        self._draw_down_left(img1, minx.down_left)
-        self._draw_down_right(img1, minx.down_right)
-        img.show()
+class KilominxDrawer(ImgDrawer):
+    """ kilominx drawer """
+        
+    def _draw_body(self): pass
 
     def _draw_up(self, img1: ImageDraw, face):
         img1.polygon([(250,7), (320,30), (250,73), (179,30)], fill=face[0], outline="black")

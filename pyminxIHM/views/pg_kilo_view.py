@@ -1,3 +1,5 @@
+""" pygame kilominx view 
+@author: LucaGoubelle """
 import pygame
 
 from pyminxIHM.pg_drawers.pg_draw_kilominx import PGKilominxDrawer
@@ -17,23 +19,13 @@ class PygameKilominxView(PGView):
     def _handle_events(self, event):
         if event.type == pygame.KEYDOWN:
             match event.key:
-                case pygame.K_k:
-                    self.minx = self.mover.simple_move(self.minx, "U")
-                case pygame.K_m:
-                    self.minx = self.mover.simple_move(self.minx, "U'")
-                case pygame.K_o:
-                    self.minx = self.mover.simple_move(self.minx, "R")
-                case pygame.K_l:
-                    self.minx = self.mover.simple_move(self.minx, "R'")
-                case pygame.K_s:
-                    self.minx = self.mover.simple_move(self.minx, "L")
-                case pygame.K_z:
-                    self.minx = self.mover.simple_move(self.minx, "L'")
-                case pygame.K_j:
-                    self.minx = self.mover.simple_move(self.minx, "F")
-                case pygame.K_f:
-                    self.minx = self.mover.simple_move(self.minx, "F'")
-                case pygame.K_LEFT:
-                    self.minx = self.mover.simple_move(self.minx, "y")
-                case pygame.K_RIGHT:
-                    self.minx = self.mover.simple_move(self.minx, "y'")
+                case pygame.K_k: self.minx = self.mover.simple_move(self.minx, "U")
+                case pygame.K_m: self.minx = self.mover.simple_move(self.minx, "U'")
+                case pygame.K_o: self.minx = self.mover.simple_move(self.minx, "R")
+                case pygame.K_l: self.minx = self.mover.simple_move(self.minx, "R'")
+                case pygame.K_s: self.minx = self.mover.simple_move(self.minx, "L")
+                case pygame.K_z: self.minx = self.mover.simple_move(self.minx, "L'")
+                case pygame.K_j: self.minx = self.mover.simple_move(self.minx, "F")
+                case pygame.K_f: self.minx = self.mover.simple_move(self.minx, "F'")
+                case pygame.K_LEFT: self.minx = self.mover.simple_move(self.minx, "y")
+                case pygame.K_RIGHT: self.minx = self.mover.simple_move(self.minx, "y'")
