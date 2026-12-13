@@ -1,18 +1,13 @@
-""" cube 5x5 scanner """
+""" cube 5x5 scanner 
+@author: LucaGoubelle """
 from pyrubik.data.cube import Cube
 from solver_helpers.scanners.cube_4x4_scanner import Cube4x4Scanner
 
 class Cube5x5Scanner(Cube4x4Scanner):
-    """ 
-    Cube 5x5 scanner 
-    @author: LucaGoubelle
-    """
+    """ Cube 5x5 scanner """
 
     def scan_edge(self, cube: Cube, orient: str) -> str:
-        """
-        scan an edge on 5x5
-        @author: LucaGoubelle
-        """
+        """ scan an edge on 5x5 """
         hmap: dict = {
             "up_front:left": "",
             "up_front:right": "",

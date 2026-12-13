@@ -1,4 +1,5 @@
-
+""" center 5x5 caster
+@author: LucaGoubelle """
 from solver_helpers.casters.centers.centers_caster import CentersCaster
 
 

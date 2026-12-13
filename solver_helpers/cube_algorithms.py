@@ -1,12 +1,8 @@
-"""
-cube's algorithms, from basics to advanced
+""" cube's algorithms, from basics to advanced
 @author: LucaGoubelle
 """
 class CubeAlgorithms:
-    """ 
-    Cube's Algorithms constants
-    @author: LucaGoubelle
-    """
+    """ Cube's Algorithms constants """
     # BASICS
     SEXY_MOVES = "R U R' U'"
     ELEVATOR = "R U R' U' R U R' U' R U R' U'"

@@ -1,4 +1,5 @@
-""" kilominx scanner """
+""" kilominx scanner 
+@author: LucaGoubelle """
 from pyminx.data.models.kilominx import Kilominx
 
 
@@ -6,6 +7,7 @@ class KilominxScanner:
     """ kilominx scanner """
 
     def scan_corner(self, minx: Kilominx, orient: str) -> Kilominx:
+        """ scan a kilominx corner """
         dico: dict = {
             "up_front_right": f"{minx.up[2]}_{minx.front[1]}_{minx.right[0]}",
             "up_front_left": f"{minx.up[3]}_{minx.front[0]}_{minx.left[1]}",
@@ -34,6 +36,7 @@ class KilominxScanner:
         return dico[orient] if orient in dico else "???"
 
     def scan_corners(self, minx: Kilominx) -> dict:
+        """ scan all corners from kilominx """
         return {
             "up_front_right": self.scan_corner(minx, "up_front_right"),
             "up_front_left": self.scan_corner(minx, "up_front_left"),

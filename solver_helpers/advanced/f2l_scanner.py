@@ -1,4 +1,5 @@
-""" F2L scanner """
+""" F2L scanner 
+@author: LucaGoubelle """
 from pyrubik.data.cube import Cube
 
 # notice: this only work for 3x3 cube only

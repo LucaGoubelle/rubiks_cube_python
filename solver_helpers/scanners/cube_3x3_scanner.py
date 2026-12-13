@@ -1,21 +1,15 @@
-""" cube 3x3 scanner """
-from typing import Dict
+""" cube 3x3 scanner 
+@author: LucaGoubelle """
 from pyrubik.data.cube import Cube
 from solver_helpers.scanners.cube_2x2_scanner import Cube2x2Scanner
 
 
 class Cube3x3Scanner(Cube2x2Scanner):
-    """ 
-    cube 3x3 scanner
-    @author: LucaGoubelle
-    """
+    """ cube 3x3 scanner """
 
     def scan_center(self, cube: Cube, orient: str) -> str:
-        """ 
-        scan a center on the 3x3
-        @author: LucaGoubelle
-        """
-        hmap: Dict[str, str] = {
+        """ scan a center on the 3x3 """
+        hmap: dict[str, str] = {
             "back": cube.back[1][1],
             "up": cube.up[1][1],
             "front": cube.front[1][1],
@@ -26,12 +20,9 @@ class Cube3x3Scanner(Cube2x2Scanner):
         return hmap[orient] if orient in hmap else "???"
 
     def scan_edge(self, cube: Cube, orient: str) -> str:
-        """ 
-        scan an edge on the 3x3 cube
-        @author: LucaGoubelle
-        """
+        """ scan an edge on the 3x3 cube """
         last: int = len(cube.front) - 1
-        hmap: Dict[str, str] = {
+        hmap: dict[str, str] = {
             "up_front": f"{cube.up[last][1]}_{cube.front[0][1]}",
             "up_right": f"{cube.up[1][last]}_{cube.right[0][1]}",
             "up_left": f"{cube.up[1][0]}_{cube.left[0][1]}",
@@ -49,12 +40,9 @@ class Cube3x3Scanner(Cube2x2Scanner):
         }
         return hmap[orient] if orient in hmap else "???"
 
-    def scan_edges(self, cube: Cube) -> Dict[str, str]:
-        """
-        return a dictionary with all edges infos
-        orients <=> colors
-        @author: LucaGoubelle
-        """
+    def scan_edges(self, cube: Cube) -> dict[str, str]:
+        """ return a dictionary with all edges infos
+        orients => colors """
         return {
             "up_front": self.scan_edge(cube, "up_front"),
             "up_right": self.scan_edge(cube, "up_right"),

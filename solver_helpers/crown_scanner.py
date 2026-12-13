@@ -1,4 +1,5 @@
-""" crown scanner """
+""" crown scanner 
+@author: LucaGoubelle """
 from typing import List
 from pyrubik.data.cube import Cube
 
@@ -10,11 +11,8 @@ class CrownScanner:
     
     
     def scan_crown(self, cube: Cube) -> Crown:
-        """ 
-        scan up crown of the cube, 
-        return a crown (list of list of string)
-        @author: LucaGoubelle
-        """
+        """ scan up crown of the cube, 
+        return a crown (list of list of string) """
         # to test
         crown: Crown = []
         crown.append(self._scan_back_of_Crown(cube))
@@ -34,6 +32,7 @@ class CrownScanner:
     
     
     def _scan_front_of_Crown(self, cube: Cube) -> Row:
+        """ scan front of crown """
         size: int = len(cube.up)
         row: list = []
         for i in range(size):
@@ -42,6 +41,7 @@ class CrownScanner:
     
     
     def _scan_up_of_Crown(self, cube: Cube, index: int) -> Row:
+        """ scan up of crown """
         last: int = len(cube.up) -1
         row: list = []
         row.append(cube.left[0][index])

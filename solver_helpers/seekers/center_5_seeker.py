@@ -1,3 +1,5 @@
+""" center 5 seeker 
+@author: LucaGoubelle """
 from pyrubik.data.cube import Cube
 
 
@@ -5,6 +7,8 @@ class Center5Seeker:
     """ center 5 seeker """
     
     def seek_center_edge(self, cube: Cube, face: str, color: str):
+        """ seek center edge on 5x5 """
+        # todo: refactoring this, it's catastrophic
         hmap_front = {}
         hmap_front["front::up"] = cube.front[1][2]
         hmap_front["front::down"] = cube.front[3][2]
@@ -44,6 +48,8 @@ class Center5Seeker:
         return "???"
     
     def seek_center_corner(self, cube: Cube, face: str, color: str):
+        """ seek center corner on 5x5 """
+        # todo: refactoring this, it's catastrophic
         hmapFront = {}
         hmapFront["front::up::right"] = cube.front[1][3]
         hmapFront["front::up::left"] = cube.front[1][1]

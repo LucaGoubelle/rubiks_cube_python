@@ -1,4 +1,5 @@
-
+""" center 7x7 caster
+@author: LucaGoubelle """
 from solver_helpers.casters.centers.centers_caster import CentersCaster
 
 

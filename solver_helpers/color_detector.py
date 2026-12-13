@@ -1,3 +1,5 @@
+""" color detector 
+@author: LucaGoubelle """
 from typing import List
 
 

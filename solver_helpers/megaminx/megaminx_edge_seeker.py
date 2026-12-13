@@ -1,5 +1,5 @@
-""" megaminx edge seeker """
-from typing import List
+""" megaminx edge seeker 
+@author: LucaGoubelle """
 from solver_helpers.megaminx.megaminx_scanner import MegaminxScanner
 from pyminx.data.models.megaminx import Megaminx
 
@@ -10,12 +10,8 @@ class MegaminxEdgeSeeker:
     def __init__(self):
         self.scanner = MegaminxScanner()
 
-
-    def seek_edge(self, minx: Megaminx, posibilities: List[str]) -> str:
-        """
-        seek a specific edge, return relatives informations
-        @author: LucaGoubelle
-        """
+    def seek_edge(self, minx: Megaminx, posibilities: list[str]) -> str:
+        """ seek a specific edge, return relatives informations """
         targeted_orient: str = ""
         targeted_colors: str = ""
         edges: dict = self.scanner.scan_edges(minx)

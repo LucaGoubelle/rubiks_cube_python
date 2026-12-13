@@ -1,4 +1,5 @@
-
+""" centers caster
+@author: LucaGoubelle """
 from pyrubik.data.cube import Cube, Face
 
 
@@ -9,6 +10,7 @@ class CentersCaster:
         self.size = 0
 
     def _get_actual_face(self, cube: Cube, face: str) -> Face:
+        """ get cube's face by face param """
         match face:
             case "up": return cube.up
             case "front": return cube.front
@@ -19,6 +21,7 @@ class CentersCaster:
             case _: return cube.front
 
     def _get_str_centers(self, color_to_filter: str, centers: Face) -> str:
+        """ get binary str from centers """
         content: str = ""
         for row in centers:
             for elem in row:
@@ -26,6 +29,7 @@ class CentersCaster:
         return content
     
     def cast(self, cube: Cube, face: str, color_to_filter: str) -> str:
+        """ cast to centers """
         if len(cube.front) != self.size:
             raise Exception(f"Cube must be a {self.size}x{self.size} to use CentersCaster class")
         actual_face: Face = self._get_actual_face(cube, face)
@@ -33,4 +37,5 @@ class CentersCaster:
         return self._get_str_centers(color_to_filter, actual_centers)
 
     def _exctract_centers(self, actual_face: Face) -> Face:
+        """ extract centers from face """
         return []

@@ -1,21 +1,16 @@
-""" cube 4x4 scanner """
+""" cube 4x4 scanner 
+@author: LucaGoubelle """
 from typing import Tuple
 from pyrubik.data.cube import Cube
 from solver_helpers.scanners.cube_3x3_scanner import Cube3x3Scanner
 
 
 class Cube4x4Scanner(Cube3x3Scanner):
-    """ 
-    cube 4x4 scanner 
-    @author: LucaGoubelle
-    """
+    """ cube 4x4 scanner """
 
     
     def scan_center(self, cube: Cube, orient: str, coord: Tuple[int,int]) -> str:
-        """ 
-        scan a center on 4x4 cube and >
-        @author: LucaGoubelle
-        """
+        """ scan a center on 4x4 cube and > """
         hmap: dict = {
             "back": cube.back[coord[0]][coord[1]],
             "up": cube.up[coord[0]][coord[1]],
@@ -28,10 +23,7 @@ class Cube4x4Scanner(Cube3x3Scanner):
     
 
     def scan_edge(self, cube: Cube, orient: str) -> str:
-        """ 
-        scan an edge on 4x4 cube
-        @author: LucaGoubelle
-        """
+        """ scan an edge on 4x4 cube """
         hmap: dict = {
             "up_front:left": cube.up[3][1]+"_"+cube.front[0][1],
             "up_front:right": cube.up[3][2]+"_"+cube.front[0][2],

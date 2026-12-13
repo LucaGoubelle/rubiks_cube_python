@@ -1,5 +1,5 @@
-""" megaminx corner seeker """
-from typing import List
+""" megaminx corner seeker
+@author: LucaGoubelle """
 from solver_helpers.megaminx.megaminx_scanner import MegaminxScanner
 from pyminx.data.models.megaminx import Megaminx
 
@@ -10,12 +10,8 @@ class MegaminxCornerSeeker:
     def __init__(self):
         self.scanner = MegaminxScanner()
 
-
-    def seek_corner(self, minx: Megaminx, posibilities: List[str]) -> str:
-        """
-        seek a specific corner, return relatives informations
-        @author: LucaGoubelle
-        """
+    def seek_corner(self, minx: Megaminx, posibilities: list[str]) -> str:
+        """ seek a specific corner, return relatives informations """
         targeted_orient: str = ""
         targeted_colors: str = ""
         corners: dict = self.scanner.scan_corners(minx)

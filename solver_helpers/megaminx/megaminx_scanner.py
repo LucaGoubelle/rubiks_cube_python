@@ -1,4 +1,5 @@
-""" megaminx scanner """
+""" megaminx scanner 
+@author: LucaGoubelle """
 from pyminx.data.models.megaminx import Megaminx
 
 
@@ -6,10 +7,7 @@ class MegaminxScanner:
     """ megaminx scanner """
 
     def scan_center(self, minx: Megaminx, orient: str) -> str:
-        """ 
-        scan a center of megaminx depending on 'orient' param
-        @author: LucaGoubelle
-        """
+        """ scan a center of megaminx depending on 'orient' param """
         dico: dict = {
             "up": minx.up[1][0],
             "front": minx.front[1][0],
@@ -28,10 +26,7 @@ class MegaminxScanner:
 
     
     def scan_edge(self, minx: Megaminx, orient: str) -> str:
-        """ 
-        scan an edge of megaminx depending on 'orient' param
-        @author: LucaGoubelle
-        """
+        """ scan an edge of megaminx depending on 'orient' param """
         dico: dict = {
             "up_front": minx.up[0][5]+"_"+minx.front[0][1],
             "up_right": f"{minx.up[0][3]}_{minx.right[0][1]}",
@@ -50,10 +45,7 @@ class MegaminxScanner:
 
     
     def scan_corner(self, minx: Megaminx, orient: str) -> str:
-        """ 
-        scan a corner of megaminx depending on 'orient' param
-        @author: LucaGoubelle
-        """
+        """ scan a corner of megaminx depending on 'orient' param """
         dico: dict = {
             "up_front_right": f"{minx.up[0][4]}_{minx.front[0][2]}_{minx.right[0][0]}",
             "up_front_left": f"{minx.up[0][6]}_{minx.front[0][0]}_{minx.left[0][2]}",
@@ -84,10 +76,7 @@ class MegaminxScanner:
 
     
     def scan_edges(self, minx: Megaminx) -> dict:
-        """ 
-        scan all edges in megaminx, return a dict of orient => colors
-        @author: LucaGoubelle
-        """
+        """ scan all edges in megaminx, return a dict of orient => colors """
         return {
             "up_front": self.scan_edge(minx, "up_front"),
             "up_right": self.scan_edge(minx, "up_right"),
@@ -104,10 +93,7 @@ class MegaminxScanner:
 
     
     def scan_corners(self, minx: Megaminx) -> dict:
-        """ 
-        scan all corners in megaminx, return a dict of orient => colors
-        @author: LucaGoubelle
-        """
+        """ scan all corners in megaminx, return a dict of orient => colors """
         return {
             "up_front_left": self.scan_corner(minx, "up_front_left"),
             "up_front_right": self.scan_corner(minx, "up_front_right"),

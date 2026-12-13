@@ -1,4 +1,5 @@
-from typing import List
+""" seeker for corner on 2x2 
+@author: LucaGoubelle """
 from pyrubik.data.cube import Cube
 from solver_helpers.scanners.cube_2x2_scanner import Cube2x2Scanner
 
@@ -9,7 +10,8 @@ class Corner2Seeker:
     def __init__(self):
         self.cube_scanner = Cube2x2Scanner()
     
-    def seek_corner(self, cube: Cube, posibilities: List[str]) -> str:
+    def seek_corner(self, cube: Cube, posibilities: list[str]) -> str:
+        """ seek corner """
         targeted_orient: str = ""
         targeted_colors: str = ""
         corners: dict = self.cube_scanner.scan_corners(cube)
