@@ -1,3 +1,5 @@
+""" cube 5x5 img drawer
+@author: LucaGoubelle """
 from PIL import Image, ImageDraw
 from pyrubikIHM.helpers.img_face_drawer import IMGFaceDrawer
 from pyrubikIHM.img_drawers.cube_img_drawer import CubeIMGDrawer

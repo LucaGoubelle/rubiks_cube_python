@@ -1,4 +1,5 @@
-""" pygame drawer 5x5 """
+""" pygame drawer 5x5 
+@author: LucaGoubelle """
 from pyrubikIHM.pg_drawers.cube_pg_drawer import CubePGDrawer
 from pyrubikIHM.helpers.pg_face_drawer import PGFaceDrawer
 

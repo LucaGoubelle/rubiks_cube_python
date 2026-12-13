@@ -1,4 +1,5 @@
-
+""" PGView
+@author: LucaGoubelle """
 import sys
 import pygame
 
@@ -23,6 +24,7 @@ class PGView:
         self.scrambler = CubeScrambler()
         
     def run(self):
+        """ run pygame window """
         while True:
             for event in pygame.event.get():
                 if event.type == pygame.QUIT:
@@ -36,7 +38,9 @@ class PGView:
             self.clock.tick(60)
 
     def _render(self):
+        """ render graphics elements """
         pass
 
     def _handle_events(self, event):
+        """ handle events """
         pass

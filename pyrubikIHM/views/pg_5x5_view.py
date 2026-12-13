@@ -1,4 +1,5 @@
-""" pygame 5x5 view """
+""" pygame 5x5 view 
+@author: LucaGoubelle """
 import pygame
 
 from pyrubik.data.json_save_handler import JSONSaveHandler

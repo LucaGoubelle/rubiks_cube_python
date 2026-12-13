@@ -1,12 +1,10 @@
-
+""" cube 3x3 img drawer
+@author: LucaGoubelle """
 from pyrubikIHM.helpers.img_face_drawer import IMGFaceDrawer
 from pyrubikIHM.img_drawers.cube_img_drawer import CubeIMGDrawer
 
 class Cube3x3IMGDrawer(CubeIMGDrawer):
-    """
-    cube 3x3 img drawer
-    @author: LucaGoubelle
-    """
+    """ cube 3x3 img drawer """
 
     def __init__(self):
         self.face_drawer = IMGFaceDrawer()

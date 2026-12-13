@@ -1,9 +1,12 @@
+""" mother class for drawer 
+@author: LucaGoubelle """
 from PIL import Image, ImageDraw
 
 class CubeIMGDrawer:
-    """ abs class for drawer """
+    """ mother class for drawer """
 
     def draw(self, cube, title=None):
+        """ draw img """
         img = Image.new("RGB", (800, 600), "#323232")
         img1 = ImageDraw.Draw(img)
         self._draw_front_face(img1, cube)

@@ -1,3 +1,5 @@
+""" drawer factory
+@author: LucaGoubelle """
 from pyrubikIHM.img_drawers.cube_img_drawer import CubeIMGDrawer
 from pyrubikIHM.img_drawers.img_draw_2x2 import Cube2x2IMGDrawer
 from pyrubikIHM.img_drawers.img_draw_3x3 import Cube3x3IMGDrawer

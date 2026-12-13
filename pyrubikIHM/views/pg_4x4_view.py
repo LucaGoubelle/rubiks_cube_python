@@ -1,4 +1,5 @@
-""" pygame 4x4 view """
+""" pygame 4x4 view 
+@author: LucaGoubelle """
 import pygame
 
 from pyrubik.data.json_save_handler import JSONSaveHandler

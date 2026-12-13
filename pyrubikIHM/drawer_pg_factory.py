@@ -1,3 +1,5 @@
+""" drawer factory
+@author: LucaGoubelle """
 from pyrubikIHM.pg_drawers.cube_pg_drawer import CubePGDrawer
 from pyrubikIHM.pg_drawers.pg_draw_2x2 import PGDrawer2x2
 from pyrubikIHM.pg_drawers.pg_draw_3x3 import PGDrawer3x3

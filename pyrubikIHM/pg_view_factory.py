@@ -1,3 +1,5 @@
+""" pygame view factory
+@author: LucaGoubelle """
 from pyrubikIHM.views.pg_view import PGView
 from pyrubikIHM.views.pg_2x2_view import Pygame2x2View
 from pyrubikIHM.views.pg_3x3_view import Pygame3x3View

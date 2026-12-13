@@ -1,3 +1,5 @@
+""" pygame 2x2 view
+@author: LucaGoubelle """
 import pygame
 
 from pyrubik.data.json_save_handler import JSONSaveHandler
@@ -47,11 +49,7 @@ class Pygame2x2View(PGView):
                     self.cube = self.mover.simple_move(self.cube, "y")
                 case pygame.K_RIGHT:
                     self.cube = self.mover.simple_move(self.cube, "y'")
-                case pygame.K_SPACE:
-                    self.cube = self.scrambler.scramble(self.cube)
-                case pygame.K_ESCAPE:
-                    self.cube = self.builder.build(2)
-                case pygame.K_1:
-                    self.json_save_handler.save("2x2.json", self.cube)
-                case pygame.K_0:
-                    self.cube = self.json_save_handler.load("2x2.json")
+                case pygame.K_SPACE: self.cube = self.scrambler.scramble(self.cube)
+                case pygame.K_ESCAPE: self.cube = self.builder.build(2)
+                case pygame.K_1: self.json_save_handler.save("2x2.json", self.cube)
+                case pygame.K_0: self.cube = self.json_save_handler.load("2x2.json")

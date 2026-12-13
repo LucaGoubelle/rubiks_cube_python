@@ -1,31 +1,20 @@
-""" sticker drawer """
+""" sticker drawer 
+@author: LucaGoubelle """
 
 
 class IMGStickerDrawer:
-    """
-    sticker drawer
-    @author: LucaGoubelle
-    """
+    """ sticker drawer """
 
     def draw_front_sticker(self, img1, x,y, elem, size=50):
-        """
-        draw a front (flat) sticker
-        @author: LucaGoubelle
-        """
+        """ draw a front (flat) sticker """
         img1.polygon([(x, y), (x+size, y), (x+size, y+size), (x, y+size)], fill=elem, outline="black")
 
     def draw_right_sticker(self, img1, x, y, elem, size=50):
-        """
-        draw a right sticker
-        @author: LucaGoubelle
-        """
+        """ draw a right sticker """
         half = size // 2
         img1.polygon([(x, y), (x+half, y-half), (x+half, y-half+size), (x, y+size)], fill=elem, outline="black")
 
     def draw_up_sticker(self, img1, x, y, elem, size=50):
-        """
-        draw a up sticker
-        @author: LucaGoubelle
-        """
+        """ draw a up sticker """
         half = size // 2
         img1.polygon([(x, y), (x+size, y), (x+size-half, y+half), (x-half, y+half)], fill=elem, outline="black")

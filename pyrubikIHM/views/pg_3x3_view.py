@@ -1,3 +1,5 @@
+""" pygame 3x3 view
+@author: LucaGoubelle """
 import pygame
 
 from pyrubik.data.json_save_handler import JSONSaveHandler

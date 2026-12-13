@@ -1,4 +1,5 @@
-
+""" cube 4x4 img drawer
+@author: LucaGoubelle """
 from pyrubikIHM.helpers.img_face_drawer import IMGFaceDrawer
 from pyrubikIHM.img_drawers.cube_img_drawer import CubeIMGDrawer
 

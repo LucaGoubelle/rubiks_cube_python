@@ -1,4 +1,5 @@
-""" cube pygame drawer """
+""" cube pygame drawer 
+@author: LucaGoubelle """
 
 class CubePGDrawer:
     """ cube pygame drawer """

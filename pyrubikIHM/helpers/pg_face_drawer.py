@@ -1,20 +1,15 @@
-""" face drawer """
+""" face drawer 
+@author: LucaGoubelle """
 from pyrubikIHM.helpers.pg_sticker_drawer import PGStickerDrawer
 
 class PGFaceDrawer:
-    """ 
-    face drawer 
-    @author: LucaGoubelle
-    """
+    """ face drawer """
 
     def __init__(self):
         self.sticker_drawer = PGStickerDrawer()
 
     def draw_front_face(self, screen, face, x,y, size=50, offset=5) -> None:
-        """
-        draw a front face of stickers
-        @author: LucaGoubelle
-        """
+        """ draw a front face of stickers """
         for i in range(len(face)):
             for j in range(len(face)):
                 calc_x: int = x+(j*size)+(j*offset)
@@ -24,10 +19,7 @@ class PGFaceDrawer:
                 )
 
     def draw_right_face(self, screen, face, x,y, size=50, offset=5):
-        """
-        draw a right face of stickers
-        @author: LucaGoubelle
-        """
+        """ draw a right face of stickers """
         half = size // 2
         for i in range(len(face)):
             for j in range(len(face)):
@@ -38,10 +30,7 @@ class PGFaceDrawer:
                 )
 
     def draw_up_face(self, screen, face, x,y, size=50, offset=5):
-        """
-        draw a up face of stickers
-        @author: LucaGoubelle
-        """
+        """ draw a up face of stickers """
         half = size // 2
         for i in range(len(face)):
             for j in range(len(face)):

@@ -1,4 +1,5 @@
-""" pygame 7x7 view """
+""" pygame 7x7 view 
+@author: LucaGoubelle """
 import pygame
 
 from pyrubik.data.json_save_handler import JSONSaveHandler
