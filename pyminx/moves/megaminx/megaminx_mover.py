@@ -27,6 +27,14 @@ class MegaminxMover(MinxMover):
             case "D'": return self.down_move.move_D_prime(minx)
             case "D2": return self.down_move.move_D2(minx)
             
+            case "DL": return self.down_move.move_DL(minx)
+            case "DL'": return self.down_move.move_DL_prime(minx)
+            case "DL2": return self.down_move.move_DL2(minx)
+            
+            case "DR": return self.down_move.move_DR(minx)
+            case "DR'": return self.down_move.move_DR_prime(minx)
+            case "DR2": return self.down_move.move_DR2(minx)
+            
             case "L": return self.std_moves.move_L(minx)
             case "L'": return self.std_moves.move_L_prime(minx)
             case "L2": return self.std_moves.move_L2(minx)
